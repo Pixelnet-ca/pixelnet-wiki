@@ -154,6 +154,12 @@ On the motherboard, the reset wire goes to the reset line and the three controll
 
 ![The connectors at the back of the console](../assets/guides/nes-lava-rgb/lava21-power-unit-ports.jpg){ .pn-photo }
 
+The new unit sits in the shell where the original module was: the DC jack and the switch line up with their openings, and the **DIN port takes the place of the RF output**. It doesn't fit the RF opening as is, so **trim the shell a little** around it.
+
+![The 2.1 power unit in the shell: DC jack, switch and DIN port](../assets/guides/nes-lava-rgb/lava21-power-unit-in-shell.jpg){ .pn-photo }
+
+![The DIN port in the old RF opening, where the shell needs trimming](../assets/guides/nes-lava-rgb/lava21-din-rf-opening.jpg){ .pn-photo }
+
 ### 8. First test (before closing)
 
 Plug the mod board back into the socket and route the wires down and to the side. Connect power and controller, then test **composite + audio**, then **RGB** with the right cable.

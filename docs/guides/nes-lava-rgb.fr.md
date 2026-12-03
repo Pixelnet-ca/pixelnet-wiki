@@ -154,6 +154,12 @@ Sur la carte mère, le fil de reset va à la ligne de reset et les trois fils de
 
 ![Les connecteurs à l'arrière de la console](../assets/guides/nes-lava-rgb/lava21-power-unit-ports.jpg){ .pn-photo }
 
+Le nouveau module prend la place de celui d'origine dans le boîtier : la prise d'alimentation et l'interrupteur s'alignent avec leurs ouvertures, et **le port DIN remplace la sortie RF**. Il n'entre pas tel quel dans l'ouverture RF : **retaillez un peu le boîtier** autour.
+
+![Le module 2.1 dans le boîtier : prise d'alimentation, interrupteur et port DIN](../assets/guides/nes-lava-rgb/lava21-power-unit-in-shell.jpg){ .pn-photo }
+
+![Le port DIN dans l'ancienne ouverture RF, où le boîtier doit être retaillé](../assets/guides/nes-lava-rgb/lava21-din-rf-opening.jpg){ .pn-photo }
+
 ### 8. Premier test (avant de refermer)
 
 Remettez la carte Lava dans le support et faites passer les fils vers le bas et sur le côté. Branchez l'alimentation et la manette, testez le **composite + l'audio**, puis le **RGB** avec le bon câble.
