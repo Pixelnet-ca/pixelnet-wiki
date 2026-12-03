@@ -66,7 +66,11 @@ Les étapes ci-dessous suivent la méthode **sur support**.
 !!! tip "Le nouveau module d'alimentation est optionnel"
     Remplacer le module d'alimentation/A-V n'est pas obligatoire. Le Lava RGB fonctionne aussi avec le module d'origine, mais le câblage est différent : sautez les étapes 3 et 7, et amenez plutôt les **8 fils vidéo (GND à CS#)** vers le connecteur de sortie que vous ajoutez (par exemple un multi-out SNES), en suivant le schéma du kit. Les étapes ci-dessous utilisent le nouveau module.
 
-    **À considérer :** le nouveau module est moins solide que celui d'origine, parce qu'il ne tient sur la carte mère que par ses **5 broches**. Brancher et débrancher des câbles à l'arrière met du stress sur ces soudures. Si vous ne vous en servez que pour l'alimentation (le RGB sortant par un multi-out, par exemple), ce n'est pas un problème.
+    **À considérer** si vous installez le nouveau module :
+
+    - **Vous perdez la sortie RF** (la prise coaxiale) : le port DIN prend sa place.
+    - **Le boîtier doit être légèrement modifié** : le port DIN n'entre pas tel quel dans l'ouverture RF.
+    - **Il est moins solide** que le module d'origine, parce qu'il ne tient sur la carte mère que par ses **5 broches**. Brancher et débrancher des câbles à l'arrière met du stress sur ces soudures. Si vous ne vous en servez que pour l'alimentation (le RGB sortant par un multi-out, par exemple), ce n'est pas un problème.
 
 ## Étapes
 

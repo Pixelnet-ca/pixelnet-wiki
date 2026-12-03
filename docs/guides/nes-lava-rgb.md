@@ -66,7 +66,11 @@ The steps below follow the **socketed** method.
 !!! tip "The new power unit is optional"
     You don't have to replace the power/A/V module. The Lava RGB works with the original module too, but the wiring is different: skip steps 3 and 7, and run the **8 video wires (GND to CS#)** to the output connector you add instead (for example a SNES multi-out), following the kit's diagram. The steps below use the new power unit.
 
-    **Something to weigh:** the new unit is less solid than the original, because it only holds on the motherboard by its **5 pins**. Plugging and unplugging cables at the back puts stress on those joints. If you only use it for power (RGB going out through a multi-out, for example), it's not an issue.
+    **Something to weigh** if you install the new unit:
+
+    - **You lose the RF output** (the coax jack): the DIN port takes its place.
+    - **The shell needs a small modification:** the DIN port doesn't fit the RF opening as is.
+    - **It's less solid** than the original module, because it only holds on the motherboard by its **5 pins**. Plugging and unplugging cables at the back puts stress on those joints. If you only use it for power (RGB going out through a multi-out, for example), it's not an issue.
 
 ## Steps
 
