@@ -16,7 +16,7 @@ D'origine, la NES à chargement frontal ne sort que du composite et du RF : une 
 - **RGB, S-Vidéo et composite** générés directement à partir du PPU : fini le flou du composite de la NES.
 - **8 palettes** qu'on change à la manette.
 - **Reset en jeu (IGR) :** on redémarre le jeu à la manette.
-- Un **nouveau module d'alimentation/A-V** avec connecteur DIN (style Saturn) remplace le module d'origine.
+- Un **nouveau module d'alimentation/A-V** avec connecteur DIN (style Saturn) remplace le module d'origine (optionnel, voir plus bas).
 
 ![La carte Lava RGB VER 2.1, avant l'installation](../assets/guides/nes-lava-rgb/lava21-board.jpg){ .pn-photo }
 
@@ -62,6 +62,11 @@ La révision de la carte mère est imprimée sur la carte (par exemple **NES-CPU
 ![Les deux méthodes : soudée directement ou sur support](../assets/guides/nes-lava-rgb/lava-methods-fr.png){ .pn-diagram }
 
 Les étapes ci-dessous suivent la méthode **sur support**.
+
+!!! tip "Le nouveau module d'alimentation est optionnel"
+    Remplacer le module d'alimentation/A-V n'est pas obligatoire. Le Lava RGB fonctionne aussi avec le module d'origine, mais le câblage est différent : sautez les étapes 3 et 7, et amenez plutôt les **8 fils vidéo (GND à CS#)** vers le connecteur de sortie que vous ajoutez (par exemple un multi-out SNES), en suivant le schéma du kit. Les étapes ci-dessous utilisent le nouveau module.
+
+    **À considérer :** le nouveau module est moins solide que celui d'origine, parce qu'il ne tient sur la carte mère que par ses **5 broches**. Brancher et débrancher des câbles à l'arrière met du stress sur ces soudures. Si vous ne vous en servez que pour l'alimentation (le RGB sortant par un multi-out, par exemple), ce n'est pas un problème.
 
 ## Étapes
 
