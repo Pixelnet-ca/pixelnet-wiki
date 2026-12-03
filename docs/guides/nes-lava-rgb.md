@@ -130,6 +130,10 @@ Connector labels on the 2.1, in order: **GND, C, Y, V, B, G, R, CS#**, then **RS
 !!! warning "DATA and LATCH"
     On the motherboard side, **DATA and LATCH are swapped** compared to their order on the Lava board. Check each wire with the multimeter against the kit diagram before soldering.
 
+On the motherboard, the reset wire goes to the reset line and the three controller wires go to the player 1 port pads (DATA, LATCH, CLK):
+
+![Where the reset and player 1 wires go on the NES-CPU-11 motherboard](../assets/guides/nes-lava-rgb/lava21-reset-p1-wires-en.jpg){ .pn-photo }
+
 ### 7. Install the new power/A/V module
 
 1. Solder a **GND** wire from the module to the motherboard ground plane.

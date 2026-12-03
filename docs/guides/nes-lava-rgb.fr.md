@@ -130,6 +130,10 @@ Marquages du connecteur sur la 2.1, dans l'ordre : **GND, C, Y, V, B, G, R, CS#*
 !!! warning "DATA et LATCH"
     Côté carte mère, **DATA et LATCH sont inversés** par rapport à leur ordre sur la carte Lava. Vérifiez chaque fil au multimètre avec le schéma du kit avant de souder.
 
+Sur la carte mère, le fil de reset va à la ligne de reset et les trois fils de manette vont aux pastilles du port joueur 1 (DATA, LATCH, CLK) :
+
+![Où vont les fils de reset et du joueur 1 sur la carte mère NES-CPU-11](../assets/guides/nes-lava-rgb/lava21-reset-p1-wires-fr.jpg){ .pn-photo }
+
 ### 7. Installer le nouveau module d'alimentation/A-V
 
 1. Soudez un fil **GND** du module au plan de masse de la carte mère.
