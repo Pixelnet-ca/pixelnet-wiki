@@ -613,7 +613,7 @@ dict(slug="sony", name="Sony",
            ("SCPH-101", "PSone", "PSone")],
    mods={
     "games": [
-     dict(n="XStation",
+     dict(n="XStation", guide="guides/ps1-xstation-pu18.md",
           en="ODE that replaces the drive: games from microSD, faster loading. Fits models up to PU-18 (SCPH-550x); not later models or the PSone.",
           fr="ODE qui remplace le lecteur : jeux sur microSD, chargement plus rapide. Pour les modèles jusqu'à PU-18 (SCPH-550x); pas les modèles plus récents ni la PSone."),
      dict(n="PicoStation",

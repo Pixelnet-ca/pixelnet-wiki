@@ -11,6 +11,8 @@ from consoles_data import BRANDS, CATS, NAME_FR, MODEL_FR, MAKERS
 from ratings_data import R as RATINGS, RATING_LABELS, DIFF_LABELS, SOURCES  # noqa: E402
 
 OUT = ROOT / "docs" / "consoles"
+# Guides that aren't about one mod, so no console page links to them.
+GENERAL_GUIDES = {"index.md", "scalers.md", "power-supplies.md"}
 
 L = {
     "en": dict(
@@ -180,6 +182,18 @@ def main():
     s = re.sub(r"  - Consoles:\n(?:      .*\n)+", "\n".join(nav) + "\n", s)
     yml.write_text(s, encoding="utf-8")
     total = sum(n_mods(c) for b in BRANDS for c in b["consoles"])
+
+    # Every guide must be linked from a mod (guide="guides/<file>.md"), or this rebuild would drop
+    # any link added by hand to a console page. Warn about guides no mod points to.
+    linked = {m["guide"] for b in BRANDS for c in b["consoles"] for ms in c["mods"].values() for m in ms if m.get("guide")}
+    for g in sorted((ROOT / "docs" / "guides").glob("*.md")):
+        rel = f"guides/{g.name}"
+        if g.name in GENERAL_GUIDES or g.name.endswith(".fr.md") or rel in linked:
+            continue
+        print(f"WARNING: {rel} is not linked from any console page: add guide=\"{rel}\" to its mod in consoles_data.py")
+    for rel in sorted(linked):
+        if not (ROOT / "docs" / rel).exists():
+            print(f"WARNING: guide={rel!r} in consoles_data.py points to a missing file")
     print(f"{len(BRANDS)} brands, {sum(len(b['consoles']) for b in BRANDS)} consoles, {total} mods")
 
 

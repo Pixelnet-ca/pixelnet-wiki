@@ -47,8 +47,7 @@ ODE that replaces the drive: games from microSD, faster loading. Fits models up 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
-:material-book-open-variant: [Installation guide (PU-18)](../../guides/ps1-xstation-pu18.md)
-
+[:material-book-open-variant: Guide](../../guides/ps1-xstation-pu18.md)
 
 ### PicoStation
 
