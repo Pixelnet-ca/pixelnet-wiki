@@ -67,7 +67,7 @@ dict(slug="nintendo", name="Nintendo",
           fr="Ajoute la sortie composite (et parfois S-Video) qui manque à la NES-101 et à la Famicom originale."),
     ],
     "audio": [
-     dict(n="Expansion audio",
+     dict(n="Expansion audio", guide="guides/nes-expansion-audio.md",
           en="Wires the expansion port so Famicom expansion sound chips (VRC6, etc.) play through the NES, with a flash cart or adapter.",
           fr="Relie le port d'expansion pour que les puces sonores Famicom (VRC6, etc.) jouent sur la NES, avec une cartouche flash ou un adaptateur."),
     ],

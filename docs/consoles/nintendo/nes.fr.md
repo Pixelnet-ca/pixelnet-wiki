@@ -68,6 +68,8 @@ Relie le port d'expansion pour que les puces sonores Famicom (VRC6, etc.) jouent
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
+[:material-book-open-variant: Guide](../../guides/nes-expansion-audio.md)
+
 ## Jeux et stockage
 
 ### EverDrive N8 Pro

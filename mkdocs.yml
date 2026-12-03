@@ -71,6 +71,7 @@ plugins:
             Resources: Ressources
             Other consoles: Autres consoles
             Region lock (CIC): Verrouillage régional (CIC)
+            Expansion audio: Audio d'expansion
 
 markdown_extensions:
   - admonition
@@ -97,6 +98,7 @@ nav:
       - NES:
           - Lava RGB 2.0: guides/nes-lava-rgb.md
           - Region lock (CIC): guides/nes-region-free.md
+          - Expansion audio: guides/nes-expansion-audio.md
       - Super Nintendo:
           - CleanRGB + EdgeBuster: guides/snes-cleanrgb-edgebuster.md
       - PlayStation:

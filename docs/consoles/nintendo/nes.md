@@ -68,6 +68,8 @@ Wires the expansion port so Famicom expansion sound chips (VRC6, etc.) play thro
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
+[:material-book-open-variant: Guide](../../guides/nes-expansion-audio.md)
+
 ## Games & storage
 
 ### EverDrive N8 Pro
