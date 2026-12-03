@@ -106,6 +106,8 @@ On coupe une patte de la puce de verrouillage. Fini le clignotement causé par l
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
+[:material-book-open-variant: Guide](../../guides/nes-region-free.md)
+
 ## Entretien et fiabilité
 
 ### Connecteur 72 broches

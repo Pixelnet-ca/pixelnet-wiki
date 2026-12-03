@@ -70,6 +70,7 @@ plugins:
             Glossary: Lexique
             Resources: Ressources
             Other consoles: Autres consoles
+            Region lock (CIC): Verrouillage régional (CIC)
 
 markdown_extensions:
   - admonition
@@ -95,6 +96,7 @@ nav:
           - Power supplies: guides/power-supplies.md
       - NES:
           - Lava RGB 2.0: guides/nes-lava-rgb.md
+          - Region lock (CIC): guides/nes-region-free.md
       - Super Nintendo:
           - CleanRGB + EdgeBuster: guides/snes-cleanrgb-edgebuster.md
       - PlayStation:

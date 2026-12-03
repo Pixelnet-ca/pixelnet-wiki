@@ -6,6 +6,7 @@
 
 ## NES
 - [NES: installing the Lava RGB 2.0](nes-lava-rgb.md)
+- [NES: removing the region lock (CIC)](nes-region-free.md)
 
 ## Super Nintendo
 - [SNES: installing the RetroSix CleanRGB + EdgeBuster](snes-cleanrgb-edgebuster.md)

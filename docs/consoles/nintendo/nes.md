@@ -106,6 +106,8 @@ Cuts one pin on the lockout chip. Ends the boot-blinking caused by the chip and 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
+[:material-book-open-variant: Guide](../../guides/nes-region-free.md)
+
 ## Maintenance & reliability
 
 ### 72-pin connector
