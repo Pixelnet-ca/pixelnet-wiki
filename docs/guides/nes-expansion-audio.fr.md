@@ -5,7 +5,7 @@ Au Japon, une cartouche Famicom pouvait contenir **sa propre puce sonore**. La c
 Résultat : des jeux japonais comme *Akumajou Densetsu* (le Castlevania III japonais), *Gimmick!* ou *Lagrange Point* sonnent nettement plus riches sur une Famicom que sur une NES d'origine. Sur une NES à chargement frontal, **une seule résistance** entre deux broches du port d'expansion ramène ce son, en 30 minutes environ.
 
 !!! info "Sources"
-    Ce guide s'appuie sur les pages du NESdev Wiki sur le [port d'expansion](https://www.nesdev.org/wiki/Expansion_port){ target=_blank }, les [broches EXP](https://www.nesdev.org/wiki/EXP_pins){ target=_blank }, le [connecteur de cartouche](https://www.nesdev.org/wiki/Cartridge_connector){ target=_blank } et les [jeux avec audio d'expansion](https://www.nesdev.org/wiki/List_of_games_with_expansion_audio){ target=_blank }, ainsi que sur [l'article du ConsoleMods Wiki sur l'audio d'expansion](https://consolemods.org/wiki/NES:Expansion_(EXP)_Audio_Mod){ target=_blank }. Les conseils de volume viennent du [mod avec potentiomètre 100k de Curriculum Crasher](https://curriculumcrasher.com/2017/01/24/nes-expanded-audio-100k-pot-mod/){ target=_blank }. Tout est en anglais. Les schémas de cette page sont des originaux de PixelNet.
+    Ce guide s'appuie sur les pages du NESdev Wiki sur le [port d'expansion](https://www.nesdev.org/wiki/Expansion_port){ target=_blank }, les [broches EXP](https://www.nesdev.org/wiki/EXP_pins){ target=_blank }, le [connecteur de cartouche](https://www.nesdev.org/wiki/Cartridge_connector){ target=_blank } et les [jeux avec audio d'expansion](https://www.nesdev.org/wiki/List_of_games_with_expansion_audio){ target=_blank }, ainsi que sur [l'article du ConsoleMods Wiki sur l'audio d'expansion](https://consolemods.org/wiki/NES:Expansion_(EXP)_Audio_Mod){ target=_blank }. Les conseils de volume viennent du [mod avec potentiomètre 100k de Curriculum Crasher](https://curriculumcrasher.com/2017/01/24/nes-expanded-audio-100k-pot-mod/){ target=_blank }. Tout est en anglais. Les schémas et les photos de cette page sont des originaux de PixelNet.
 
 ## Ce que ça fait
 
@@ -56,6 +56,10 @@ Quelques autres cartouches japonaises ont des puces de voix ou d'échantillons. 
 - **Tournevis Phillips**
 - *Optionnel, pour un bouton de volume :* une **résistance de 20 kΩ** et un **potentiomètre de 50 kΩ ou 100 kΩ** (voir « Équilibrer le volume »)
 
+Voici la résistance utilisée sur les photos plus bas : une résistance à couche métallique à 5 bandes, 1 %. Lisez-la à partir de la bande jaune (elle paraît verdâtre sur le corps bleu) : **jaune, violet, noir, rouge, brun** = 47 kΩ. Si vous doutez des couleurs, vérifiez-la au multimètre avant de souder.
+
+![Une résistance de 47 kΩ 1 % seule, bandes jaune, violet, noir, rouge, brun](../assets/guides/nes-expansion-audio/photo-resistor-fr.jpg){ .pn-diagram }
+
 ## Étapes
 
 ### 1. Ouvrir la console
@@ -64,11 +68,13 @@ Débranchez tout. Retirez les 6 vis sous la console et soulevez le boîtier du d
 
 ### 2. Trouver le port d'expansion
 
-Retournez la carte mère. Le port d'expansion est le **large connecteur de bord à 48 contacts** sous la carte, celui qui se trouve derrière le petit volet de plastique sous la console. Il a deux rangées de 24 contacts : les broches 1 à 24 sur une rangée, 25 à 48 sur l'autre.
+Retournez la carte mère pour voir le côté des soudures. Le connecteur du port d'expansion est monté de l'autre côté de la carte, donc ici vous ne voyez que ses broches : **deux longues rangées de 24 soudures**, côte à côte, avec un **picot de plastique noir à chaque bout**. Sur la NES-001, il se trouve dans la moitié basse de la carte, parallèle au bord cartouche (les contacts dorés qui entrent dans le connecteur 72 broches). On soude la résistance directement sur ces soudures : aucun fil à passer et pas besoin d'ouvrir le volet sous la console.
+
+![Dessous de la carte mère de la NES : la flèche montre le connecteur du port d'expansion, deux rangées de 24 broches entre deux picots noirs, avec la résistance déjà en place](../assets/guides/nes-expansion-audio/photo-board-fr.jpg){ .pn-diagram }
 
 ### 3. Repérer les broches 3 et 9
 
-Sur la rangée des broches 1 à 24, la broche 1 est le **+5 V** et la broche 2 est la **masse**. La broche 3 est la suivante, et la broche 9 est six contacts plus loin.
+Les broches 1 à 24 sont sur la rangée **la plus loin du bord cartouche**. La broche 1 est la première de cette rangée, du côté indiqué sur la photo plus haut. La broche 1 est le **+5 V** et la broche 2 est la **masse**. La broche 3 est la suivante, et la broche 9 est six broches plus loin.
 
 ![Broches 1 à 9 du port d'expansion : la broche 3 est l'entrée de mélange audio et la broche 9 est EXP6, reliées par une résistance de 47 kΩ](../assets/guides/nes-expansion-audio/expaudio-port-fr.png){ .pn-diagram }
 
@@ -77,7 +83,9 @@ Sur la rangée des broches 1 à 24, la broche 1 est le **+5 V** et la broche 2 e
 
 ### 4. Souder la résistance
 
-Soudez la **résistance de 47 kΩ** entre la **broche 9** et la **broche 3**. Gardez la soudure près du côté carte de chaque contact, mettez-en le moins possible et ne faites pas de pont avec les broches voisines. Isolez les pattes avec de la gaine ou du Kapton, et couchez la résistance à plat pour que la console se referme.
+Soudez la **résistance de 47 kΩ** entre la **broche 9** et la **broche 3**, directement sur leurs soudures. Pliez les pattes pour que le corps soit couché à plat entre les deux rangées, ajoutez un peu de soudure fraîche sur chaque joint et ne faites pas de pont avec les broches voisines. Coupez le surplus des pattes, et isolez-les avec de la gaine ou du Kapton si elles passent près d'autres soudures.
+
+![Gros plan des broches du port d'expansion numérotées de 1 à 9, avec la résistance de 47 kΩ soudée sur les broches 3 et 9](../assets/guides/nes-expansion-audio/photo-pins-fr.jpg){ .pn-diagram }
 
 ### 5. Préparer votre cartouche
 

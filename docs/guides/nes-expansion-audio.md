@@ -5,7 +5,7 @@ In Japan, a Famicom cartridge could carry **its own sound chip**. The console pa
 The result: Japanese games like *Akumajou Densetsu* (the Japanese Castlevania III), *Gimmick!* or *Lagrange Point* sound noticeably richer on a Famicom than on a stock NES. On a front-loader, **one resistor** between two pins of the expansion port brings that sound back, in about 30 minutes.
 
 !!! info "Sources"
-    This guide is based on the NESdev Wiki pages on the [expansion port](https://www.nesdev.org/wiki/Expansion_port){ target=_blank }, the [EXP pins](https://www.nesdev.org/wiki/EXP_pins){ target=_blank }, the [cartridge connector](https://www.nesdev.org/wiki/Cartridge_connector){ target=_blank } and the [games with expansion audio](https://www.nesdev.org/wiki/List_of_games_with_expansion_audio){ target=_blank }, and on the [ConsoleMods Wiki expansion audio article](https://consolemods.org/wiki/NES:Expansion_(EXP)_Audio_Mod){ target=_blank }. The volume tips come from [Curriculum Crasher's 100k pot mod](https://curriculumcrasher.com/2017/01/24/nes-expanded-audio-100k-pot-mod/){ target=_blank }. All in English. The diagrams on this page are PixelNet originals.
+    This guide is based on the NESdev Wiki pages on the [expansion port](https://www.nesdev.org/wiki/Expansion_port){ target=_blank }, the [EXP pins](https://www.nesdev.org/wiki/EXP_pins){ target=_blank }, the [cartridge connector](https://www.nesdev.org/wiki/Cartridge_connector){ target=_blank } and the [games with expansion audio](https://www.nesdev.org/wiki/List_of_games_with_expansion_audio){ target=_blank }, and on the [ConsoleMods Wiki expansion audio article](https://consolemods.org/wiki/NES:Expansion_(EXP)_Audio_Mod){ target=_blank }. The volume tips come from [Curriculum Crasher's 100k pot mod](https://curriculumcrasher.com/2017/01/24/nes-expanded-audio-100k-pot-mod/){ target=_blank }. All in English. The diagrams and photos on this page are PixelNet originals.
 
 ## What it does
 
@@ -56,6 +56,10 @@ A few other Japanese carts have voice or sample chips. The NESdev list linked ab
 - **Phillips screwdriver**
 - *Optional, for a volume knob:* a **20 kΩ resistor** and a **50 kΩ or 100 kΩ potentiometer** (see "Balancing the volume")
 
+This is the resistor used in the photos below: a 5-band, 1% metal film type. Read it from the yellow end (it looks greenish on the blue body): **yellow, violet, black, red, brown** = 47 kΩ. If you're not sure of a resistor's colours, check it with the multimeter before soldering.
+
+![A 47 kΩ 1% resistor on its own, bands yellow, violet, black, red, brown](../assets/guides/nes-expansion-audio/photo-resistor-en.jpg){ .pn-diagram }
+
 ## Steps
 
 ### 1. Open the console
@@ -64,11 +68,13 @@ Unplug everything. Remove the 6 screws under the console and lift the top shell.
 
 ### 2. Find the expansion port
 
-Turn the motherboard over. The expansion port is the **wide 48-contact edge connector** on the underside of the board, the one that sits behind the small plastic flap under the console. It has two rows of 24 contacts: pins 1 to 24 on one row, 25 to 48 on the other.
+Turn the motherboard over so you see the solder side. The expansion port connector is mounted on the other side of the board, so here you only see its pins: **two long rows of 24 solder joints**, side by side, with a **black plastic peg at each end**. On the NES-001, it sits in the lower half of the board, parallel to the cartridge edge (the gold fingers that go into the 72-pin connector). You solder the resistor right on these joints: no wires to run and no need to open the flap under the console.
+
+![Back of the NES motherboard: the arrow points to the expansion port connector, two rows of 24 pins between two black pegs, with the resistor already in place](../assets/guides/nes-expansion-audio/photo-board-en.jpg){ .pn-diagram }
 
 ### 3. Identify pins 3 and 9
 
-On the row that holds pins 1 to 24, pin 1 is **+5 V** and pin 2 is **ground**. Pin 3 is the next one, and pin 9 is six contacts further along.
+Pins 1 to 24 are on the row **farther from the cartridge edge**. Pin 1 is the first pin of that row at the end shown in the photo above. Pin 1 is **+5 V** and pin 2 is **ground**. Pin 3 is the next one, and pin 9 is six pins further along.
 
 ![Expansion port pins 1 to 9: pin 3 is the audio mix input and pin 9 is EXP6, linked by a 47 kΩ resistor](../assets/guides/nes-expansion-audio/expaudio-port-en.png){ .pn-diagram }
 
@@ -77,7 +83,9 @@ On the row that holds pins 1 to 24, pin 1 is **+5 V** and pin 2 is **ground**. P
 
 ### 4. Solder the resistor
 
-Solder the **47 kΩ resistor** between **pin 9** and **pin 3**. Keep the solder near the board end of each contact, use as little as you can, and don't bridge the neighbouring pins. Insulate the legs with heat-shrink or Kapton, and lay the resistor flat so the console still closes.
+Solder the **47 kΩ resistor** between **pin 9** and **pin 3**, right on their solder joints. Bend the legs so the body lies flat between the two rows, add a little fresh solder to each joint and don't bridge the neighbouring pins. Trim the extra leg length, and insulate the legs with heat-shrink or Kapton if they pass close to other joints.
+
+![Close-up of the expansion port pins numbered 1 to 9, with the 47 kΩ resistor soldered on pins 3 and 9](../assets/guides/nes-expansion-audio/photo-pins-en.jpg){ .pn-diagram }
 
 ### 5. Set up your cartridge
 
