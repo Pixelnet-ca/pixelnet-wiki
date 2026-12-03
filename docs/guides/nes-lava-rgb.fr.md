@@ -36,7 +36,7 @@ La révision de la carte mère est imprimée sur la carte (par exemple **NES-CPU
 **Le kit (Lava RGB 2.0 ou 2.1) :**
 
 - La carte Lava RGB
-- Le module d'alimentation/A-V de remplacement (avec connecteur DIN)
+- Le module d'alimentation/A-V de remplacement (avec connecteur DIN) : *optionnel*, inclus seulement dans certains kits. Voir [la note plus bas](#etapes)
 - Un connecteur à 12 fils
 - Deux barrettes de 20 broches (broches carrées)
 

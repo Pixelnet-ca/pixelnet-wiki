@@ -36,7 +36,7 @@ The motherboard revision is printed on the board (for example **NES-CPU-10**).
 **Kit (Lava RGB 2.0 or 2.1):**
 
 - The Lava RGB mod board
-- The replacement power/A/V module (with DIN connector)
+- The replacement power/A/V module (with DIN connector): *optional*, only in some kits. See [the note below](#steps)
 - A 12-wire connector
 - Two 20-pin headers (square pins)
 
