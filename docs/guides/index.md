@@ -5,7 +5,7 @@
 - [Replacement power supplies](power-supplies.md)
 
 ## NES
-- [NES: installing the Lava RGB 2.0](nes-lava-rgb.md)
+- [NES: installing the Lava RGB 2.0 / 2.1](nes-lava-rgb.md)
 - [NES: removing the region lock (CIC)](nes-region-free.md)
 - [NES: expansion audio (the Famicom's extra sound)](nes-expansion-audio.md)
 

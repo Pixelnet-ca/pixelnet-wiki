@@ -96,7 +96,7 @@ nav:
           - Which scaler?: guides/scalers.md
           - Power supplies: guides/power-supplies.md
       - NES:
-          - Lava RGB 2.0: guides/nes-lava-rgb.md
+          - Lava RGB 2.0 / 2.1: guides/nes-lava-rgb.md
           - Region lock (CIC): guides/nes-region-free.md
           - Expansion audio: guides/nes-expansion-audio.md
       - Super Nintendo:

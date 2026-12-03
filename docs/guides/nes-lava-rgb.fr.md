@@ -1,6 +1,6 @@
-# NES : installer le Lava RGB 2.0
+# NES : installer le Lava RGB 2.0 / 2.1
 
-D'origine, la NES à chargement frontal ne sort que du composite et du RF : une image floue et baveuse. La carte **Lava RGB 2.0** se branche directement sur la puce vidéo (PPU) et vous donne du **RGB, du S-Vidéo et un composite propre**, en plus de 8 palettes de couleurs et d'un reset en jeu.
+D'origine, la NES à chargement frontal ne sort que du composite et du RF : une image floue et baveuse. La carte **Lava RGB** (versions 2.0 et 2.1) se branche directement sur la puce vidéo (PPU) et vous donne du **RGB, du S-Vidéo et un composite propre**, en plus de 8 palettes de couleurs et d'un reset en jeu.
 
 !!! warning "Installation avancée"
     Il faut **retirer le PPU** (40 broches) et le **module d'alimentation/A-V d'origine** de la carte mère. Ça prend un bon outil de dessoudage et de la patience. Pas à l'aise ? PixelNet peut [l'installer pour vous](https://pixelnet.ca/fr/products/lava-rgb-nes).
@@ -8,8 +8,8 @@ D'origine, la NES à chargement frontal ne sort que du composite et du RF : une 
 !!! info "Sources"
     Ce guide s'appuie sur les instructions fournies avec le kit et sur un [journal d'installation public détaillé](https://amaiorano.io/2025/09/03/lava-rgb.html){ target=_blank } (en anglais, carte NES-CPU-10). Les schémas de cette page sont des originaux de PixelNet.
 
-!!! note "Photos à venir"
-    Pour l'instant, ce guide utilise des schémas. **Avec le temps, on ajoutera nos propres photos**, prises pendant nos installations du Lava RGB 2.0, étape par étape.
+!!! note "Nos photos"
+    Les photos de cette page viennent d'une installation PixelNet d'un **Lava RGB 2.1** avec son module d'alimentation, sur une carte mère **NES-CPU-11** (décembre 2026). Les étapes sont les mêmes pour le 2.0.
 
 ## Ce que ça fait
 
@@ -17,6 +17,9 @@ D'origine, la NES à chargement frontal ne sort que du composite et du RF : une 
 - **8 palettes** qu'on change à la manette.
 - **Reset en jeu (IGR) :** on redémarre le jeu à la manette.
 - Un **nouveau module d'alimentation/A-V** avec connecteur DIN (style Saturn) remplace le module d'origine.
+
+![La carte Lava RGB VER 2.1, avant l'installation](../assets/guides/nes-lava-rgb/lava21-board.jpg){ .pn-photo }
+
 
 ## Compatibilité
 
@@ -30,12 +33,14 @@ La révision de la carte mère est imprimée sur la carte (par exemple **NES-CPU
 
 ## Ce qu'il vous faut
 
-**Le kit (Lava RGB 2.0, « NES senior VER 2.0 ») :**
+**Le kit (Lava RGB 2.0 ou 2.1) :**
 
 - La carte Lava RGB
 - Le module d'alimentation/A-V de remplacement (avec connecteur DIN)
 - Un connecteur à 12 fils
 - Deux barrettes de 20 broches (broches carrées)
+
+![Le module d'alimentation 2.1 : prise d'alimentation, interrupteur et connecteur A/V DIN, avec les prises RCA composite et audio à l'arrière](../assets/guides/nes-lava-rgb/lava21-power-unit.jpg){ .pn-photo }
 
 **À acheter à part :**
 
@@ -62,11 +67,15 @@ Les étapes ci-dessous suivent la méthode **sur support**.
 
 ### 1. Ouvrir la console et sortir la carte mère
 
-Retirez les vis du boîtier, le connecteur de cartouche (le « connecteur 72 broches ») et sortez la carte mère. Notez sa révision.
+Retirez les vis du boîtier, le connecteur de cartouche (le « connecteur 72 broches ») et sortez la carte mère. Notez sa révision (la nôtre : **NES-CPU-11**).
 
 ### 2. Retirer le PPU
 
 Le PPU, c'est la puce vidéo de 40 broches. Ajoutez de la soudure fraîche et du flux sur chaque broche, puis videz chaque broche au pistolet à dessouder. Les broches sur le grand **plan de masse** gardent la chaleur : remettez de la soudure, attendez, dessoudez de nouveau. Quand toutes les broches bougent librement, sortez le PPU sans forcer.
+
+![Pistolet à dessouder sur les broches du PPU, sous la carte mère](../assets/guides/nes-lava-rgb/nes-ppu-desolder.jpg){ .pn-photo }
+
+![Des trous propres et vides : la broche est libre](../assets/guides/nes-lava-rgb/nes-ppu-pads-clear.jpg){ .pn-photo }
 
 ### 3. Retirer le module d'alimentation/A-V d'origine
 
@@ -75,9 +84,17 @@ Le PPU, c'est la puce vidéo de 40 broches. Ajoutez de la soudure fraîche et du
 3. Par l'intérieur, dessoudez les **5 broches** du module.
 4. Dégagez le module en le basculant doucement. **Les 5 broches restent sur la carte mère** : le nouveau module se soude dessus.
 
+![Le module d'alimentation/A-V d'origine, encore sur la carte mère](../assets/guides/nes-lava-rgb/nes-original-av-module.jpg){ .pn-photo }
+
+![Module retiré : les 5 broches restent sur la carte mère](../assets/guides/nes-lava-rgb/nes-module-5-pins.jpg){ .pn-photo }
+
 ### 4. Coucher les condensateurs
 
 Trois condensateurs de la carte mère sont trop hauts : la carte Lava ne passe pas par-dessus. Remplacez-les (kit de condensateurs) et **couchez-les à plat** avant de souder. Même capacité, tension égale ou supérieure, attention à la polarité.
+
+![Avant : le condensateur d'origine est trop haut](../assets/guides/nes-lava-rgb/nes-caps-before.jpg){ .pn-photo }
+
+![Après : condensateur neuf, couché à plat](../assets/guides/nes-lava-rgb/nes-caps-after.jpg){ .pn-photo }
 
 ### 5. Préparer la carte Lava
 
@@ -88,15 +105,27 @@ Trois condensateurs de la carte mère sont trop hauts : la carte Lava ne passe p
 5. Coupez à ras les broches qui se retrouveraient sous le PPU.
 6. Soudez le **PPU sur la carte Lava**, encoche alignée avec le marquage de la carte.
 
+![Le support 40 broches soudé à la place du PPU](../assets/guides/nes-lava-rgb/nes-socket-installed.jpg){ .pn-photo }
+
+![Les broches rondes tournées soudées sous la carte Lava](../assets/guides/nes-lava-rgb/lava21-machined-pins.jpg){ .pn-photo }
+
+![Le PPU est maintenant sur la carte Lava](../assets/guides/nes-lava-rgb/lava21-ppu-on-board.jpg){ .pn-photo }
+
 ### 6. Brancher le connecteur à 12 fils
+
+Marquages du connecteur sur la 2.1, dans l'ordre : **GND, C, Y, V, B, G, R, CS#**, puis **RST, CLK, DATA, LATCH**.
+
+![Les 12 pastilles et leurs marquages sur le Lava RGB 2.1](../assets/guides/nes-lava-rgb/lava21-header-labels.jpg){ .pn-photo }
 
 | Fils | Vont vers |
 |---|---|
-| **1 à 8** | Les pastilles correspondantes du **nouveau module d'alimentation/A-V** (même ordre que les marquages des deux cartes) |
+| **1 à 8** (GND à CS#) | Les pastilles correspondantes du **nouveau module d'alimentation/A-V** (même ordre que les marquages des deux cartes) |
 | **RST** | La **ligne de reset** de la carte mère (là où se branche le bouton Reset) |
 | **CLK, DATA, LATCH** | Les lignes de la **manette du joueur 1** (pour l'IGR et les palettes) |
 
 ![Connecteur à 12 fils : où va chaque fil](../assets/guides/nes-lava-rgb/lava-wiring-fr.png){ .pn-diagram }
+
+![Le connecteur à 12 fils soudé sur la carte Lava](../assets/guides/nes-lava-rgb/lava21-connector-soldered.jpg){ .pn-photo }
 
 !!! warning "DATA et LATCH"
     Côté carte mère, **DATA et LATCH sont inversés** par rapport à leur ordre sur la carte Lava. Vérifiez chaque fil au multimètre avec le schéma du kit avant de souder.
@@ -108,9 +137,15 @@ Trois condensateurs de la carte mère sont trop hauts : la carte Lava ne passe p
 3. Branchez le **5 V** sur la pastille **PV** du module et l'**audio** sur la pastille **PA**.
 4. Optionnel : branchez la nappe 8 fils sur un connecteur multi-out de SNES.
 
+![Le module d'alimentation soudé en place, ses 8 fils branchés](../assets/guides/nes-lava-rgb/lava21-power-unit-wired.jpg){ .pn-photo }
+
+![Les connecteurs à l'arrière de la console](../assets/guides/nes-lava-rgb/lava21-power-unit-ports.jpg){ .pn-photo }
+
 ### 8. Premier test (avant de refermer)
 
 Remettez la carte Lava dans le support et faites passer les fils vers le bas et sur le côté. Branchez l'alimentation et la manette, testez le **composite + l'audio**, puis le **RGB** avec le bon câble.
+
+![Tout est en place avant de refermer : carte Lava, connecteur et module d'alimentation](../assets/guides/nes-lava-rgb/lava21-full-install.jpg){ .pn-photo }
 
 ### 9. Optionnel : audio d'extension
 
