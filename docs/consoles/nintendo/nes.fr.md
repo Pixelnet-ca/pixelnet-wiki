@@ -22,7 +22,7 @@ RGB, S-Video et composite propre directement du PPU, 8 palettes et reset en jeu.
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d4">■■■■</span> **Expert** · Dessouder de grosses puces ou soulever des pattes, retouches de carte. Bons outils de dessoudage requis.
 </div>
 
-:material-wrench: **Installé par PixelNet** · [:material-book-open-variant: Guide](../../guides/nes-lava-rgb.md)
+[:material-wrench: **Installé par PixelNet**](https://pixelnet.ca/fr/products/lava-rgb-nes) · [:material-book-open-variant: Guide](../../guides/nes-lava-rgb.md)
 
 ### NESRGB
 
@@ -34,7 +34,7 @@ Carte installée sous le PPU qui ajoute le RGB avec palettes au choix (6 sur la 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d4">■■■■</span> **Expert** · Dessouder de grosses puces ou soulever des pattes, retouches de carte. Bons outils de dessoudage requis.
 </div>
 
-:material-account-hard-hat: par [Tim Worthington](https://etim.net.au){ target=_blank } · [:material-cart: Acheter](https://etim.net.au/shop/shop.php){ target=_blank }
+[:material-wrench: **Installé par PixelNet**](https://pixelnet.ca/fr/products/nesrgb-nes) · :material-account-hard-hat: par [Tim Worthington](https://etim.net.au){ target=_blank } · [:material-cart: Acheter](https://etim.net.au/shop/shop.php){ target=_blank }
 
 ### Hi-Def NES
 
@@ -132,7 +132,9 @@ NES-001 seulement. Remplace le connecteur 72 broches par une fente style Topload
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d1">■□□□</span> **Facile** · Tournevis (souvent une pointe spéciale), pièces prêtes à installer, sans soudure.
 </div>
 
-:material-wrench: **Installé par PixelNet** · :material-account-hard-hat: par [BlueShell3D](https://blueshell3d.com){ target=_blank } · [:material-cart: Acheter](https://blueshell3d.com/products/nin10-drawer){ target=_blank }
+[:material-wrench: **Installé par PixelNet**](https://pixelnet.ca/fr/products/nin10-drawer-nes) · :material-account-hard-hat: par [BlueShell3D](https://blueshell3d.com){ target=_blank } · [:material-cart: Acheter](https://blueshell3d.com/products/nin10-drawer){ target=_blank }
 
 !!! tip "Tu veux faire installer un mod ?"
     PixelNet installe des mods et répare des consoles sur demande, même pour des mods absents de la boutique. Écris à [support@pixelnet.ca](mailto:support@pixelnet.ca) ou visite [pixelnet.ca](https://pixelnet.ca).
+
+    [:material-store: Mods, réparations et kits NES / Famicom dans la boutique PixelNet](https://pixelnet.ca/fr/collections/nes)

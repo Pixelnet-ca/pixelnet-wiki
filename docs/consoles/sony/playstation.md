@@ -47,7 +47,7 @@ ODE that replaces the drive: games from microSD, faster loading. Fits models up 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
-[:material-book-open-variant: Guide](../../guides/ps1-xstation-pu18.md)
+[:material-wrench: **PixelNet installs it**](https://pixelnet.ca/products/xstation-playstation) · [:material-book-open-variant: Guide](../../guides/ps1-xstation-pu18.md)
 
 ### PicoStation
 
@@ -105,5 +105,9 @@ Replaces the old electrolytic capacitors. Fixes or prevents hum, weak sound, dim
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
+[:material-cart: PixelNet cap kit](https://pixelnet.ca/products/cap-kit-playstation)
+
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).
+
+    [:material-store: PlayStation mods, repairs and kits in the PixelNet shop](https://pixelnet.ca/collections/playstation)

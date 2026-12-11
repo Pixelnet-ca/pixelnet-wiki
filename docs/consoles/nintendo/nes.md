@@ -22,7 +22,7 @@ RGB, S-Video and clean composite straight from the PPU, 8 palettes and in-game r
 <span class="pn-k">Install</span> <span class="pn-bar pn-d4">■■■■</span> **Expert** · Desoldering large chips or lifting chip pins, board rework. Good desoldering tools needed.
 </div>
 
-:material-wrench: **PixelNet installs it** · [:material-book-open-variant: Guide](../../guides/nes-lava-rgb.md)
+[:material-wrench: **PixelNet installs it**](https://pixelnet.ca/products/lava-rgb-nes) · [:material-book-open-variant: Guide](../../guides/nes-lava-rgb.md)
 
 ### NESRGB
 
@@ -34,7 +34,7 @@ Board that sits under the PPU and adds RGB with selectable palettes (6 on the 20
 <span class="pn-k">Install</span> <span class="pn-bar pn-d4">■■■■</span> **Expert** · Desoldering large chips or lifting chip pins, board rework. Good desoldering tools needed.
 </div>
 
-:material-account-hard-hat: by [Tim Worthington](https://etim.net.au){ target=_blank } · [:material-cart: Buy](https://etim.net.au/shop/shop.php){ target=_blank }
+[:material-wrench: **PixelNet installs it**](https://pixelnet.ca/products/nesrgb-nes) · :material-account-hard-hat: by [Tim Worthington](https://etim.net.au){ target=_blank } · [:material-cart: Buy](https://etim.net.au/shop/shop.php){ target=_blank }
 
 ### Hi-Def NES
 
@@ -132,7 +132,9 @@ NES-001 only. Replaces the 72-pin connector with a Toploader-style slot in a dra
 <span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
 </div>
 
-:material-wrench: **PixelNet installs it** · :material-account-hard-hat: by [BlueShell3D](https://blueshell3d.com){ target=_blank } · [:material-cart: Buy](https://blueshell3d.com/products/nin10-drawer){ target=_blank }
+[:material-wrench: **PixelNet installs it**](https://pixelnet.ca/products/nin10-drawer-nes) · :material-account-hard-hat: by [BlueShell3D](https://blueshell3d.com){ target=_blank } · [:material-cart: Buy](https://blueshell3d.com/products/nin10-drawer){ target=_blank }
 
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).
+
+    [:material-store: NES / Famicom mods, repairs and kits in the PixelNet shop](https://pixelnet.ca/collections/nes)

@@ -22,7 +22,7 @@ Refait le signal RGB et enlève le ghosting et les contours flous des pixels. Ga
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
-:material-wrench: **Installé par PixelNet** · [:material-book-open-variant: Guide](../../guides/snes-cleanrgb-edgebuster.md) · :material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **Installé par PixelNet**](https://pixelnet.ca/fr/products/cleanrgb-edgebuster-retrosix-super-nintendo) · [:material-book-open-variant: Guide](../../guides/snes-cleanrgb-edgebuster.md) · :material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
 
 ### SNES Edge-Enhancer
 
@@ -122,3 +122,5 @@ Remplace le régulateur linéaire 7805, qui chauffe, par un modèle moderne : mo
 
 !!! tip "Tu veux faire installer un mod ?"
     PixelNet installe des mods et répare des consoles sur demande, même pour des mods absents de la boutique. Écris à [support@pixelnet.ca](mailto:support@pixelnet.ca) ou visite [pixelnet.ca](https://pixelnet.ca).
+
+    [:material-store: Mods, réparations et kits Super Nintendo / Super Famicom dans la boutique PixelNet](https://pixelnet.ca/fr/collections/super-nintendo)

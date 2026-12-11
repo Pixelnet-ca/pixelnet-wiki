@@ -117,5 +117,9 @@ Replaces the old electrolytic capacitors. Fixes or prevents hum, weak sound, dim
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
+[:material-cart: PixelNet cap kit](https://pixelnet.ca/products/cap-kit-sega-saturn)
+
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).
+
+    [:material-store: Saturn mods, repairs and kits in the PixelNet shop](https://pixelnet.ca/collections/sega-saturn)

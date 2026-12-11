@@ -17,7 +17,7 @@ GENERAL_GUIDES = {"index.md", "scalers.md", "power-supplies.md"}
 L = {
     "en": dict(
         models="Models", model="Model", note="Note", console="Console", years="Years",
-        pn="PixelNet installs it", guide="Guide", ni="No install", by="by", buy="Buy", community="Community", install="Install",
+        pn="PixelNet installs it", kit="PixelNet cap kit", shop_t="See it in the shop", shop_c="{name} mods, repairs and kits in the PixelNet shop", guide="Guide", ni="No install", by="by", buy="Buy", community="Community", install="Install",
         how_t="How the ratings work",
         how=("**Community rating** (1 to 5 stars) sums up what modders say in forums, on Reddit and in reviews: how well the mod works, how reliable it is and whether it's worth it. "
              "**Install difficulty** (0 to 4) says how hard it is to install yourself and what skills you need. "
@@ -38,7 +38,7 @@ L = {
     ),
     "fr": dict(
         models="Modèles", model="Modèle", note="Note", console="Console", years="Années",
-        pn="Installé par PixelNet", guide="Guide", ni="Sans installation", by="par", buy="Acheter", community="Communauté", install="Installation",
+        pn="Installé par PixelNet", kit="Kit de condensateurs PixelNet", shop_t="Voir dans la boutique", shop_c="Mods, réparations et kits {name} dans la boutique PixelNet", guide="Guide", ni="Sans installation", by="par", buy="Acheter", community="Communauté", install="Installation",
         how_t="Comment fonctionnent les notes",
         how=("La **note de la communauté** (1 à 5 étoiles) résume ce que disent les moddeurs sur les forums, Reddit et dans les critiques : si le mod fonctionne bien, s'il est fiable et s'il en vaut la peine. "
              "La **difficulté d'installation** (0 à 4) indique à quel point c'est dur à installer soi-même et les compétences requises. "
@@ -58,6 +58,48 @@ L = {
         start_b="Pour la plupart des consoles : d'abord un **recap** si elle est vieille, ensuite la **vidéo** (RGB ou HDMI), puis **jeux et stockage**.",
     ),
 }
+
+
+# ── PixelNet shop links (pixelnet.ca) ─────────────────────────────────
+# Keep in step with the live store: only ACTIVE products and published collections.
+SHOP = "https://pixelnet.ca"
+# (console slug, mod name) -> product handle. These mods also get the "PixelNet installs it" tag.
+STORE_PRODUCTS = {
+    ("nes", "Lava RGB 2.0"): "lava-rgb-nes",
+    ("nes", "NESRGB"): "nesrgb-nes",
+    ("nes", "Nin10-Drawer"): "nin10-drawer-nes",
+    ("snes", "CleanRGB + EdgeBuster (RetroSix)"): "cleanrgb-edgebuster-retrosix-super-nintendo",
+    ("genesis", "Triple Bypass (3BP)"): "triple-bypass-3bp-genesis",
+    ("genesis", "Recap"): "recap-genesis",
+    ("master-system", "Recap"): "recap-master-system",
+    ("game-gear", "Recap (essential)"): "recap-game-gear",
+    ("dreamcast", "GDEMU"): "gdemu-dreamcast",
+    ("playstation", "XStation"): "xstation-playstation",
+    ("2600", "Recap"): "recap-atari-2600",
+}
+# console slug -> DIY cap kit handle (linked on the console's recap entry)
+STORE_KITS = {
+    "nes": "cap-kit-nes", "snes": "cap-kit-super-nintendo", "n64": "cap-kit-nintendo-64",
+    "game-boy": "cap-kit-game-boy", "game-boy-color": "cap-kit-game-boy-color", "game-boy-advance": "cap-kit-game-boy-advance",
+    "master-system": "cap-kit-master-system", "genesis": "cap-kit-genesis", "saturn": "cap-kit-sega-saturn",
+    "dreamcast": "cap-kit-dreamcast", "game-gear": "cap-kit-game-gear", "playstation": "cap-kit-playstation",
+    "playstation-2": "cap-kit-playstation-2", "2600": "cap-kit-atari-2600",
+}
+# console slug -> shop collection handle
+STORE_COLLECTIONS = {
+    "nes": "nes", "snes": "super-nintendo", "n64": "nintendo-64", "gamecube": "gamecube", "wii": "wii",
+    "game-boy": "game-boy", "game-boy-color": "game-boy-color", "game-boy-advance": "game-boy-advance",
+    "master-system": "master-system", "genesis": "genesis-mega-drive", "saturn": "sega-saturn",
+    "dreamcast": "dreamcast", "game-gear": "game-gear", "playstation": "playstation",
+    "playstation-2": "playstation-2", "psp": "psp", "2600": "atari-2600", "5200": "atari-5200",
+    "7800": "atari-7800", "lynx": "atari-lynx", "jaguar": "atari-jaguar", "turbografx-16": "turbografx-16",
+    "neo-geo": "neo-geo-aes", "neo-geo-pocket-color": "neo-geo-pocket-color", "xbox": "xbox",
+    "3do": "3do", "colecovision": "colecovision", "intellivision": "intellivision", "vectrex": "vectrex",
+}
+
+
+def shop_url(kind, handle, lang):
+    return f"{SHOP}{'/fr' if lang == 'fr' else ''}/{kind}/{handle}"
 
 
 def sfx(lang):
@@ -85,8 +127,14 @@ def console_page(b, c, lang):
         o += [f"## {en if lang == 'en' else fr}", ""]
         for m in mods:
             tags = []
-            if m.get("pn"):
+            prod = STORE_PRODUCTS.get((c["slug"], m["n"]))
+            if prod:
+                tags.append(f"[:material-wrench: **{t['pn']}**]({shop_url('products', prod, lang)})")
+            elif m.get("pn"):
                 tags.append(f":material-wrench: **{t['pn']}**")
+            kit = STORE_KITS.get(c["slug"])
+            if kit and m["n"].startswith("Recap"):
+                tags.append(f"[:material-cart: {t['kit']}]({shop_url('products', kit, lang)})")
             if m.get("guide"):
                 tags.append(f"[:material-book-open-variant: {t['guide']}](../../{m['guide']})")
             if m.get("by"):
@@ -115,7 +163,11 @@ def console_page(b, c, lang):
                       "</div>", ""]
             if tags:
                 o += [" · ".join(tags), ""]
-    o += [f'!!! tip "{t["help_t"]}"', f"    {t['help']}", ""]
+    o += [f'!!! tip "{t["help_t"]}"', f"    {t['help']}"]
+    coll = STORE_COLLECTIONS.get(c["slug"])
+    if coll:
+        o += ["", f"    [:material-store: {t['shop_c'].format(name=c['name'])}]({shop_url('collections', coll, lang)})"]
+    o += [""]
     return "\n".join(o)
 
 

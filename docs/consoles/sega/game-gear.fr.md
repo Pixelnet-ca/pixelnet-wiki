@@ -146,6 +146,8 @@ Les condensateurs coulent sur presque toutes les consoles : pas de son, écran s
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
+[:material-wrench: **Installé par PixelNet**](https://pixelnet.ca/fr/products/recap-game-gear) · [:material-cart: Kit de condensateurs PixelNet](https://pixelnet.ca/fr/products/cap-kit-game-gear)
+
 ## Boîtier et boutons
 
 ### Boîtiers Prestige
@@ -162,3 +164,5 @@ Boîtiers de remplacement complets en ABS japonais, prêts pour les écrans IPS.
 
 !!! tip "Tu veux faire installer un mod ?"
     PixelNet installe des mods et répare des consoles sur demande, même pour des mods absents de la boutique. Écris à [support@pixelnet.ca](mailto:support@pixelnet.ca) ou visite [pixelnet.ca](https://pixelnet.ca).
+
+    [:material-store: Mods, réparations et kits Game Gear dans la boutique PixelNet](https://pixelnet.ca/fr/collections/game-gear)

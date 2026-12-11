@@ -68,3 +68,5 @@ New shells and buttons, IPS-ready.
 
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).
+
+    [:material-store: Neo Geo Pocket Color mods, repairs and kits in the PixelNet shop](https://pixelnet.ca/collections/neo-geo-pocket-color)

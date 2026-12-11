@@ -117,5 +117,9 @@ Remplace les vieux condensateurs électrolytiques. Règle ou prévient le bourdo
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
+[:material-cart: Kit de condensateurs PixelNet](https://pixelnet.ca/fr/products/cap-kit-sega-saturn)
+
 !!! tip "Tu veux faire installer un mod ?"
     PixelNet installe des mods et répare des consoles sur demande, même pour des mods absents de la boutique. Écris à [support@pixelnet.ca](mailto:support@pixelnet.ca) ou visite [pixelnet.ca](https://pixelnet.ca).
+
+    [:material-store: Mods, réparations et kits Saturn dans la boutique PixelNet](https://pixelnet.ca/fr/collections/sega-saturn)

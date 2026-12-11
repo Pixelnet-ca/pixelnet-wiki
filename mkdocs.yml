@@ -1,6 +1,6 @@
 site_name: PixelNet Wiki
 site_url: https://wiki.pixelnet.ca/
-site_description: Guides, mods et réparation de consoles rétro — PixelNet, Trois-Rivières
+site_description: Retro console mod guides, ratings and repair tips by PixelNet, a mod and repair shop in Trois-Rivières, Canada.
 copyright: © PixelNet · <a href="https://pixelnet.ca">pixelnet.ca</a> · <a href="https://ko-fi.com/pixelnetca">Support PixelNetCA ☕</a>
 
 theme:
@@ -60,6 +60,7 @@ plugins:
         - locale: fr
           name: Français
           build: true
+          site_description: Guides de mods, notes et conseils de réparation de consoles rétro par PixelNet, atelier de mods à Trois-Rivières, Québec.
           nav_translations:
             Home: Accueil
             Guides: Guides

@@ -82,3 +82,5 @@ The clock capacitor leaks and eats the board. Remove it on every Xbox, modded or
 
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).
+
+    [:material-store: Xbox (original) mods, repairs and kits in the PixelNet shop](https://pixelnet.ca/collections/xbox)

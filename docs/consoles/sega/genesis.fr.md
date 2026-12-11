@@ -23,7 +23,7 @@ Modèle 2 : contourne l'encodeur vidéo d'origine. RGB net sans jailbars, en plu
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
-:material-wrench: **Installé par PixelNet**
+[:material-wrench: **Installé par PixelNet**](https://pixelnet.ca/fr/products/triple-bypass-3bp-genesis)
 
 ### CleanRGB
 
@@ -159,5 +159,9 @@ Remplace les vieux condensateurs électrolytiques. Règle ou prévient le bourdo
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
+[:material-wrench: **Installé par PixelNet**](https://pixelnet.ca/fr/products/recap-genesis) · [:material-cart: Kit de condensateurs PixelNet](https://pixelnet.ca/fr/products/cap-kit-genesis)
+
 !!! tip "Tu veux faire installer un mod ?"
     PixelNet installe des mods et répare des consoles sur demande, même pour des mods absents de la boutique. Écris à [support@pixelnet.ca](mailto:support@pixelnet.ca) ou visite [pixelnet.ca](https://pixelnet.ca).
+
+    [:material-store: Mods, réparations et kits Genesis / Mega Drive dans la boutique PixelNet](https://pixelnet.ca/fr/collections/genesis-mega-drive)

@@ -23,7 +23,7 @@ Model 2: bypasses the stock video encoder. Sharp RGB with no jailbars, plus clea
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
-:material-wrench: **PixelNet installs it**
+[:material-wrench: **PixelNet installs it**](https://pixelnet.ca/products/triple-bypass-3bp-genesis)
 
 ### CleanRGB
 
@@ -159,5 +159,9 @@ Replaces the old electrolytic capacitors. Fixes or prevents hum, weak sound, dim
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
+[:material-wrench: **PixelNet installs it**](https://pixelnet.ca/products/recap-genesis) · [:material-cart: PixelNet cap kit](https://pixelnet.ca/products/cap-kit-genesis)
+
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).
+
+    [:material-store: Genesis / Mega Drive mods, repairs and kits in the PixelNet shop](https://pixelnet.ca/collections/genesis-mega-drive)

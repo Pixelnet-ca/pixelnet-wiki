@@ -112,3 +112,5 @@ Boîtiers prêts pour l'IPS, boutons de couleur et lentille en verre.
 
 !!! tip "Tu veux faire installer un mod ?"
     PixelNet installe des mods et répare des consoles sur demande, même pour des mods absents de la boutique. Écris à [support@pixelnet.ca](mailto:support@pixelnet.ca) ou visite [pixelnet.ca](https://pixelnet.ca).
+
+    [:material-store: Mods, réparations et kits Game Boy Advance / SP dans la boutique PixelNet](https://pixelnet.ca/fr/collections/game-boy-advance)

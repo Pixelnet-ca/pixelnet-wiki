@@ -68,3 +68,5 @@ Nouveaux boîtiers et boutons, prêts pour l'IPS.
 
 !!! tip "Tu veux faire installer un mod ?"
     PixelNet installe des mods et répare des consoles sur demande, même pour des mods absents de la boutique. Écris à [support@pixelnet.ca](mailto:support@pixelnet.ca) ou visite [pixelnet.ca](https://pixelnet.ca).
+
+    [:material-store: Mods, réparations et kits Neo Geo Pocket Color dans la boutique PixelNet](https://pixelnet.ca/fr/collections/neo-geo-pocket-color)

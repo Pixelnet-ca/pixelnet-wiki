@@ -47,7 +47,7 @@ ODE qui remplace le lecteur : jeux sur microSD, chargement plus rapide. Pour les
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
-[:material-book-open-variant: Guide](../../guides/ps1-xstation-pu18.md)
+[:material-wrench: **Installé par PixelNet**](https://pixelnet.ca/fr/products/xstation-playstation) · [:material-book-open-variant: Guide](../../guides/ps1-xstation-pu18.md)
 
 ### PicoStation
 
@@ -105,5 +105,9 @@ Remplace les vieux condensateurs électrolytiques. Règle ou prévient le bourdo
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
+[:material-cart: Kit de condensateurs PixelNet](https://pixelnet.ca/fr/products/cap-kit-playstation)
+
 !!! tip "Tu veux faire installer un mod ?"
     PixelNet installe des mods et répare des consoles sur demande, même pour des mods absents de la boutique. Écris à [support@pixelnet.ca](mailto:support@pixelnet.ca) ou visite [pixelnet.ca](https://pixelnet.ca).
+
+    [:material-store: Mods, réparations et kits PlayStation dans la boutique PixelNet](https://pixelnet.ca/fr/collections/playstation)

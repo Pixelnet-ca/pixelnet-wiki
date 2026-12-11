@@ -22,7 +22,7 @@ Rebuilds the RGB signal and removes ghosting and blurry pixel edges. Huge gain o
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
-:material-wrench: **PixelNet installs it** · [:material-book-open-variant: Guide](../../guides/snes-cleanrgb-edgebuster.md) · :material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **PixelNet installs it**](https://pixelnet.ca/products/cleanrgb-edgebuster-retrosix-super-nintendo) · [:material-book-open-variant: Guide](../../guides/snes-cleanrgb-edgebuster.md) · :material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
 
 ### SNES Edge-Enhancer
 
@@ -122,3 +122,5 @@ Replaces the hot 7805 linear regulator with a modern drop-in: less heat, more st
 
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).
+
+    [:material-store: Super Nintendo / Super Famicom mods, repairs and kits in the PixelNet shop](https://pixelnet.ca/collections/super-nintendo)

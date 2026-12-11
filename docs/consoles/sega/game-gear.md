@@ -146,6 +146,8 @@ The capacitors leak on nearly every unit: no sound, dim or blank screen. A recap
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
+[:material-wrench: **PixelNet installs it**](https://pixelnet.ca/products/recap-game-gear) · [:material-cart: PixelNet cap kit](https://pixelnet.ca/products/cap-kit-game-gear)
+
 ## Shell & buttons
 
 ### Prestige shells
@@ -162,3 +164,5 @@ Complete replacement shells in Japanese ABS, ready for IPS screens.
 
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).
+
+    [:material-store: Game Gear mods, repairs and kits in the PixelNet shop](https://pixelnet.ca/collections/game-gear)
