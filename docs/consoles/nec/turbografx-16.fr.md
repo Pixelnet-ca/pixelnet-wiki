@@ -8,7 +8,7 @@
 | **PC Engine / Core Grafx** | Japon |
 | **TurboDuo / PC Engine Duo** | Console et CD en un |
 
-**Légende :** :material-wrench: **Installé par PixelNet** · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
+**Légende :** :material-wrench: **Installé par PixelNet** (produit en boutique, ou sur demande : écris-nous) · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
 
 ## Vidéo
 
@@ -22,7 +22,7 @@ Trousse RGB pour la Turbo Duo, Duo-R, Duo-RX et SuperGrafx.
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
-:material-account-hard-hat: par [Voultar](https://voultar.com/index.php?route=product/category&path=59){ target=_blank } · [:material-cart: Acheter](https://voultar.com/index.php?route=product/category&path=59){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · :material-account-hard-hat: par [Voultar](https://voultar.com/index.php?route=product/category&path=59){ target=_blank } · [:material-cart: Acheter](https://voultar.com/index.php?route=product/category&path=59){ target=_blank }
 
 ### Mod RGB
 
@@ -33,6 +33,8 @@ Carte d'amplificateur interne pour une sortie RGB nette.
 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
 
 ## Jeux et stockage
 
@@ -72,6 +74,8 @@ Joue les HuCards japonaises sur une TurboGrafx-16 (et vice versa).
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
+
 ## Entretien et fiabilité
 
 ### Recap (Duo : essentiel)
@@ -84,6 +88,8 @@ Les condensateurs de la TurboDuo coulent et abîment la carte : fais le recap t�
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
+
 ### Entretien du laser CD
 
 Nettoyage, ajustement ou remplacement du laser.
@@ -93,6 +99,8 @@ Nettoyage, ajustement ou remplacement du laser.
 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
 
 !!! tip "Tu veux faire installer un mod ?"
     PixelNet installe des mods et répare des consoles sur demande, même pour des mods absents de la boutique. Écris à [support@pixelnet.ca](mailto:support@pixelnet.ca) ou visite [pixelnet.ca](https://pixelnet.ca).

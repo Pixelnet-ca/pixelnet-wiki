@@ -8,7 +8,7 @@
 | **SNS-101** | SNES Jr / Mini: no RGB stock |
 | **SHVC-001** | Super Famicom (Japan) |
 
-**Legend:** :material-wrench: **PixelNet installs it** · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
+**Legend:** :material-wrench: **PixelNet installs it** (shop product, or on request: write to us) · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
 
 ## Video
 
@@ -34,7 +34,7 @@ Rebuilds the RGB signal and removes ghosting and blurry pixel edges. Huge gain o
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
-:material-account-hard-hat: by [Voultar](https://voultar.com/index.php?route=product/category&path=59){ target=_blank } · [:material-cart: Buy](https://voultar.com/index.php?route=product/category&path=59){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [Voultar](https://voultar.com/index.php?route=product/category&path=59){ target=_blank } · [:material-cart: Buy](https://voultar.com/index.php?route=product/category&path=59){ target=_blank }
 
 ### SNESRGB (bypass)
 
@@ -46,7 +46,7 @@ RGB bypass amplifier: cleaner RGB on 1CHIP consoles, and brings RGB back on the 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
-:material-account-hard-hat: by [Voultar](https://voultar.com/index.php?route=product/category&path=59){ target=_blank } · [:material-cart: Buy](https://voultar.com/index.php?route=product/category&path=59){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [Voultar](https://voultar.com/index.php?route=product/category&path=59){ target=_blank } · [:material-cart: Buy](https://voultar.com/index.php?route=product/category&path=59){ target=_blank }
 
 ## Games & storage
 
@@ -72,7 +72,7 @@ Reprogrammable memory that replaces a cartridge's ROM, for example to put a tran
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
-:material-account-hard-hat: by [Voultar](https://voultar.com/index.php?route=product/category&path=59){ target=_blank } · [:material-cart: Buy](https://voultar.com/index.php?route=product/category&path=59){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [Voultar](https://voultar.com/index.php?route=product/category&path=59){ target=_blank } · [:material-cart: Buy](https://voultar.com/index.php?route=product/category&path=59){ target=_blank }
 
 ## Region & frequency
 
@@ -86,6 +86,8 @@ Replaces the lockout chip: play any region and switch 50/60 Hz from the reset bu
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
+
 ### Cartridge slot trim
 
 Removes the plastic tabs so Super Famicom carts fit a North American SNES.
@@ -95,6 +97,8 @@ Removes the plastic tabs so Super Famicom carts fit a North American SNES.
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 ## Upgrades & features
 
@@ -108,6 +112,8 @@ Raises the CPU clock to reduce slowdown in some games. Compatibility varies by g
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
+
 ## Power & battery
 
 ### Switching regulator
@@ -119,6 +125,8 @@ Replaces the hot 7805 linear regulator with a modern drop-in: less heat, more st
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).

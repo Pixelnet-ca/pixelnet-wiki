@@ -17,7 +17,7 @@ GENERAL_GUIDES = {"index.md", "scalers.md", "power-supplies.md"}
 L = {
     "en": dict(
         models="Models", model="Model", note="Note", console="Console", years="Years",
-        pn="PixelNet installs it", kit="PixelNet cap kit", shop_t="See it in the shop", shop_c="{name} mods, repairs and kits in the PixelNet shop", guide="Guide", ni="No install", by="by", buy="Buy", community="Community", install="Install",
+        pn="PixelNet installs it", pn_req="PixelNet installs it (on request)", kit="PixelNet cap kit", shop_t="See it in the shop", shop_c="{name} mods, repairs and kits in the PixelNet shop", guide="Guide", ni="No install", by="by", buy="Buy", community="Community", install="Install",
         how_t="How the ratings work",
         how=("**Community rating** (1 to 5 stars) sums up what modders say in forums, on Reddit and in reviews: how well the mod works, how reliable it is and whether it's worth it. "
              "**Install difficulty** (0 to 4) says how hard it is to install yourself and what skills you need. "
@@ -25,7 +25,7 @@ L = {
         sources_t="Main sources", diff_t="Difficulty levels", rate_t="Rating levels",
         makers="Mod makers", makers_b="Mods marked with a maker's name are designed by them. Buy from the maker directly: you support the people who make these mods.",
         intro="Pick a brand, then a console, to see every mod available for it, grouped by type.",
-        legend=("**Legend:** :material-wrench: **PixelNet installs it** · "
+        legend=("**Legend:** :material-wrench: **PixelNet installs it** (shop product, or on request: write to us) · "
                 ":material-book-open-variant: **Guide** on this wiki · "
                 ":material-power-plug: **No install** (cart, adapter or software) · "
                 ":material-cart: **Buy** from the official source"),
@@ -38,7 +38,7 @@ L = {
     ),
     "fr": dict(
         models="Modèles", model="Modèle", note="Note", console="Console", years="Années",
-        pn="Installé par PixelNet", kit="Kit de condensateurs PixelNet", shop_t="Voir dans la boutique", shop_c="Mods, réparations et kits {name} dans la boutique PixelNet", guide="Guide", ni="Sans installation", by="par", buy="Acheter", community="Communauté", install="Installation",
+        pn="Installé par PixelNet", pn_req="Installé par PixelNet (sur demande)", kit="Kit de condensateurs PixelNet", shop_t="Voir dans la boutique", shop_c="Mods, réparations et kits {name} dans la boutique PixelNet", guide="Guide", ni="Sans installation", by="par", buy="Acheter", community="Communauté", install="Installation",
         how_t="Comment fonctionnent les notes",
         how=("La **note de la communauté** (1 à 5 étoiles) résume ce que disent les moddeurs sur les forums, Reddit et dans les critiques : si le mod fonctionne bien, s'il est fiable et s'il en vaut la peine. "
              "La **difficulté d'installation** (0 à 4) indique à quel point c'est dur à installer soi-même et les compétences requises. "
@@ -46,7 +46,7 @@ L = {
         sources_t="Sources principales", diff_t="Niveaux de difficulté", rate_t="Niveaux de note",
         makers="Concepteurs de mods", makers_b="Les mods marqués du nom d'un concepteur sont conçus par lui. Achète directement chez le concepteur : tu soutiens ceux qui créent ces mods.",
         intro="Choisis une marque, puis une console, pour voir tous les mods offerts, classés par type.",
-        legend=("**Légende :** :material-wrench: **Installé par PixelNet** · "
+        legend=("**Légende :** :material-wrench: **Installé par PixelNet** (produit en boutique, ou sur demande : écris-nous) · "
                 ":material-book-open-variant: **Guide** sur ce wiki · "
                 ":material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · "
                 ":material-cart: **Acheter** à la source officielle"),
@@ -130,8 +130,9 @@ def console_page(b, c, lang):
             prod = STORE_PRODUCTS.get((c["slug"], m["n"]))
             if prod:
                 tags.append(f"[:material-wrench: **{t['pn']}**]({shop_url('products', prod, lang)})")
-            elif m.get("pn"):
-                tags.append(f":material-wrench: **{t['pn']}**")
+            elif not m.get("ni") and not m.get("nopn"):
+                # PixelNet installs almost any mod on request: link to the contact page.
+                tags.append(f"[:material-wrench: **{t['pn_req']}**]({shop_url('pages', 'contact', lang)})")
             kit = STORE_KITS.get(c["slug"])
             if kit and m["n"].startswith("Recap"):
                 tags.append(f"[:material-cart: {t['kit']}]({shop_url('products', kit, lang)})")

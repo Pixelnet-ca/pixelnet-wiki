@@ -6,7 +6,7 @@
 |---|---|
 | **NEOP1000x** | Neo Geo Pocket Color |
 
-**Legend:** :material-wrench: **PixelNet installs it** · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
+**Legend:** :material-wrench: **PixelNet installs it** (shop product, or on request: write to us) · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
 
 ## Screen
 
@@ -20,7 +20,7 @@ Backlit IPS, 5% larger, with touch controls for brightness, colours and pixel ef
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
-:material-account-hard-hat: by [Hispeedido](https://www.hispeedido.com){ target=_blank } · [:material-cart: Buy](https://www.hispeedido.com){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [Hispeedido](https://www.hispeedido.com){ target=_blank } · [:material-cart: Buy](https://www.hispeedido.com){ target=_blank }
 
 ### IPS screen kit
 
@@ -31,6 +31,8 @@ Backlit IPS screen with brightness levels.
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 ## Power & battery
 
@@ -44,6 +46,8 @@ USB-C rechargeable battery instead of AA batteries.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
+
 ### Clock battery
 
 Replace the CR2032 that keeps saves and settings.
@@ -53,6 +57,8 @@ Replace the CR2032 that keeps saves and settings.
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 ## Shell & buttons
 
@@ -65,6 +71,8 @@ New shells and buttons, IPS-ready.
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).

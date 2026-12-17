@@ -8,7 +8,7 @@
 | **NES-101** | Chargement par le haut, RF seulement |
 | **HVC-001 / HVC-101** | Famicom / AV Famicom (Japon) |
 
-**Légende :** :material-wrench: **Installé par PixelNet** · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
+**Légende :** :material-wrench: **Installé par PixelNet** (produit en boutique, ou sur demande : écris-nous) · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
 
 ## Vidéo
 
@@ -46,6 +46,8 @@ Sortie HDMI numérique (jusqu'à 1080p) avec palettes, scanlines et menu à l'é
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d4">■■■■</span> **Expert** · Dessouder de grosses puces ou soulever des pattes, retouches de carte. Bons outils de dessoudage requis.
 </div>
 
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
+
 ### Mod AV (top-loader, Famicom)
 
 Ajoute la sortie composite (et parfois S-Video) qui manque à la NES-101 et à la Famicom originale.
@@ -55,6 +57,8 @@ Ajoute la sortie composite (et parfois S-Video) qui manque à la NES-101 et à l
 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
 
 ## Audio
 
@@ -68,7 +72,7 @@ Relie le port d'expansion pour que les puces sonores Famicom (VRC6, etc.) jouent
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
-[:material-book-open-variant: Guide](../../guides/nes-expansion-audio.md)
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · [:material-book-open-variant: Guide](../../guides/nes-expansion-audio.md)
 
 ## Jeux et stockage
 
@@ -96,7 +100,7 @@ Trousse RetroSix pour jouer les cartouches de toutes les régions sur ta NES.
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
-:material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · :material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
 
 ### Désactivation du 10NES (CIC)
 
@@ -108,7 +112,7 @@ On coupe une patte de la puce de verrouillage. Fini le clignotement causé par l
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
-[:material-book-open-variant: Guide](../../guides/nes-region-free.md)
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · [:material-book-open-variant: Guide](../../guides/nes-region-free.md)
 
 ## Entretien et fiabilité
 
@@ -121,6 +125,8 @@ Remettre à neuf ou remplacer le connecteur de cartouche : le remède principal 
 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d1">■□□□</span> **Facile** · Tournevis (souvent une pointe spéciale), pièces prêtes à installer, sans soudure.
 </div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
 
 ### Nin10-Drawer
 

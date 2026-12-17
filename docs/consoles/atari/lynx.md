@@ -7,7 +7,7 @@
 | **Lynx I** | Original, larger |
 | **Lynx II** | Smaller, better screen |
 
-**Legend:** :material-wrench: **PixelNet installs it** · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
+**Legend:** :material-wrench: **PixelNet installs it** (shop product, or on request: write to us) · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
 
 ## Screen
 
@@ -21,7 +21,7 @@ IPS screen kit for the Lynx II that also adds an HDMI output to play on a TV.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
-:material-account-hard-hat: by [Hispeedido](https://www.hispeedido.com){ target=_blank } · [:material-cart: Buy](https://www.hispeedido.com){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [Hispeedido](https://www.hispeedido.com){ target=_blank } · [:material-cart: Buy](https://www.hispeedido.com){ target=_blank }
 
 ### CleanScreen IPS
 
@@ -33,7 +33,7 @@ Replaces the dim, power-hungry screen with an IPS display: better colours and mu
 <span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
 </div>
 
-:material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
 
 ### LCD / IPS screen kit
 
@@ -44,6 +44,8 @@ Bright modern screen with sharp pixels.
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 ## Power & battery
 
@@ -57,7 +59,7 @@ Replaces the power circuit and adds a USB power input, with optional LiPo batter
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
-:material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
 
 ### Rechargeable battery
 
@@ -68,6 +70,8 @@ USB-C rechargeable pack instead of six AA batteries.
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 ## Maintenance & reliability
 
@@ -80,6 +84,8 @@ Replaces the old electrolytic capacitors. Fixes or prevents hum, weak sound, dim
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).

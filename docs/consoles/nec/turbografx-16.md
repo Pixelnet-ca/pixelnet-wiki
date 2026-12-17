@@ -8,7 +8,7 @@
 | **PC Engine / Core Grafx** | Japan |
 | **TurboDuo / PC Engine Duo** | Console + CD in one |
 
-**Legend:** :material-wrench: **PixelNet installs it** · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
+**Legend:** :material-wrench: **PixelNet installs it** (shop product, or on request: write to us) · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
 
 ## Video
 
@@ -22,7 +22,7 @@ RGB kit for the Turbo Duo, Duo-R, Duo-RX and SuperGrafx.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
-:material-account-hard-hat: by [Voultar](https://voultar.com/index.php?route=product/category&path=59){ target=_blank } · [:material-cart: Buy](https://voultar.com/index.php?route=product/category&path=59){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [Voultar](https://voultar.com/index.php?route=product/category&path=59){ target=_blank } · [:material-cart: Buy](https://voultar.com/index.php?route=product/category&path=59){ target=_blank }
 
 ### RGB mod
 
@@ -33,6 +33,8 @@ Internal amplifier board for a sharp RGB output.
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 ## Games & storage
 
@@ -72,6 +74,8 @@ Plays Japanese HuCards on a TurboGrafx-16 (and the other way around).
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
+
 ## Maintenance & reliability
 
 ### Recap (Duo: essential)
@@ -84,6 +88,8 @@ The TurboDuo's capacitors leak and damage the board: recap it early.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
+
 ### CD laser service
 
 Laser cleaning, adjustment or replacement.
@@ -93,6 +99,8 @@ Laser cleaning, adjustment or replacement.
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).

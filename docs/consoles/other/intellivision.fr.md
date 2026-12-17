@@ -6,7 +6,7 @@
 |---|---|
 | **Intellivision I / II** | Mattel |
 
-**Légende :** :material-wrench: **Installé par PixelNet** · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
+**Légende :** :material-wrench: **Installé par PixelNet** (produit en boutique, ou sur demande : écris-nous) · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
 
 ## Vidéo
 
@@ -20,6 +20,8 @@ Composite propre (et S-Video avec certaines trousses) au lieu du RF.
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
+
 ## Entretien et fiabilité
 
 ### Recap
@@ -31,6 +33,8 @@ Remplace les vieux condensateurs électrolytiques. Règle ou prévient le bourdo
 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
 
 !!! tip "Tu veux faire installer un mod ?"
     PixelNet installe des mods et répare des consoles sur demande, même pour des mods absents de la boutique. Écris à [support@pixelnet.ca](mailto:support@pixelnet.ca) ou visite [pixelnet.ca](https://pixelnet.ca).

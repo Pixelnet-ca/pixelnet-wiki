@@ -8,7 +8,7 @@
 | **MVS** | Carte d'arcade |
 | **Neo Geo CD / CDZ** | Sur CD |
 
-**Légende :** :material-wrench: **Installé par PixelNet** · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
+**Légende :** :material-wrench: **Installé par PixelNet** (produit en boutique, ou sur demande : écris-nous) · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
 
 ## Vidéo
 
@@ -22,7 +22,7 @@ Carte RGB active pour l'AES : signal propre dès la source.
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
-:material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · :material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
 
 ## Améliorations et fonctions
 
@@ -36,7 +36,7 @@ BIOS de remplacement : changement de région et de mode, codes de triche, test s
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
-[:material-cart: Acheter](http://unibios.free.fr){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · [:material-cart: Acheter](http://unibios.free.fr){ target=_blank }
 
 ### Conversion MVS en console
 
@@ -47,6 +47,8 @@ Transforme une carte d'arcade MVS en console de salon avec ports de manette et s
 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
 
 ## Alimentation et batterie
 
@@ -60,7 +62,7 @@ Alimente l'AES par USB-C.
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
-:material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · :material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
 
 ## Entretien et fiabilité
 
@@ -74,6 +76,8 @@ Remplace les vieux condensateurs électrolytiques. Règle ou prévient le bourdo
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
+
 ### Entretien du laser CD
 
 Entretien du laser de la Neo Geo CD et CDZ.
@@ -83,6 +87,8 @@ Entretien du laser de la Neo Geo CD et CDZ.
 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
 
 !!! tip "Tu veux faire installer un mod ?"
     PixelNet installe des mods et répare des consoles sur demande, même pour des mods absents de la boutique. Écris à [support@pixelnet.ca](mailto:support@pixelnet.ca) ou visite [pixelnet.ca](https://pixelnet.ca).

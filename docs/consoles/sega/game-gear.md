@@ -6,7 +6,7 @@
 |---|---|
 | **2110** | Game Gear (North America) |
 
-**Legend:** :material-wrench: **PixelNet installs it** · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
+**Legend:** :material-wrench: **PixelNet installs it** (shop product, or on request: write to us) · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
 
 ## Video
 
@@ -20,7 +20,7 @@ Connects the Game Gear to a TV: composite, S-Video and RGB. Not compatible with 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d4">■■■■</span> **Expert** · Desoldering large chips or lifting chip pins, board rework. Good desoldering tools needed.
 </div>
 
-:material-account-hard-hat: by [Tim Worthington](https://etim.net.au){ target=_blank } · [:material-cart: Buy](https://etim.net.au/shop/shop.php){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [Tim Worthington](https://etim.net.au){ target=_blank } · [:material-cart: Buy](https://etim.net.au/shop/shop.php){ target=_blank }
 
 ## Screen
 
@@ -34,7 +34,7 @@ RetroSix IPS screen kit, with versions for VA0/1/2 and VA4/VA5 boards.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
-:material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
 
 ### Hispeedido laminated IPS
 
@@ -46,7 +46,7 @@ RetroSix IPS screen kit, with versions for VA0/1/2 and VA4/VA5 boards.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
-:material-account-hard-hat: by [Hispeedido](https://www.hispeedido.com){ target=_blank } · [:material-cart: Buy](https://www.hispeedido.com){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [Hispeedido](https://www.hispeedido.com){ target=_blank } · [:material-cart: Buy](https://www.hispeedido.com){ target=_blank }
 
 ### IPS / LCD screen kit
 
@@ -57,6 +57,8 @@ Modern screen with sharp pixels, no ghosting, and often scaling options.
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 ## Audio
 
@@ -70,7 +72,7 @@ Stereo and mono audio amplifier for clean, loud sound.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
-:material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
 
 ### Hispeedido sound board
 
@@ -82,7 +84,7 @@ Brand-new replacement audio board: no more leaking capacitors on the old one.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
 </div>
 
-:material-account-hard-hat: by [Hispeedido](https://www.hispeedido.com){ target=_blank } · [:material-cart: Buy](https://www.hispeedido.com){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [Hispeedido](https://www.hispeedido.com){ target=_blank } · [:material-cart: Buy](https://www.hispeedido.com){ target=_blank }
 
 ### Audio board
 
@@ -93,6 +95,8 @@ Recap or replacement of the audio board for clean, loud sound.
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 ## Upgrades & features
 
@@ -106,7 +110,7 @@ Brand-new motherboard for VA1/2/4/5 consoles: better audio and stability, USB-C,
 <span class="pn-k">Install</span> <span class="pn-bar pn-d4">■■■■</span> **Expert** · Desoldering large chips or lifting chip pins, board rework. Good desoldering tools needed.
 </div>
 
-:material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
 
 ## Power & battery
 
@@ -120,7 +124,7 @@ Drop-in power board with USB-C and lithium batteries. An AA version takes six Ni
 <span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
 </div>
 
-:material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
 
 ### CleanPower
 
@@ -132,7 +136,7 @@ Drop-in replacement power board with a USB-C connector.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
 </div>
 
-:material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
 
 ## Maintenance & reliability
 
@@ -160,7 +164,7 @@ Complete replacement shells in Japanese ABS, ready for IPS screens.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
 </div>
 
-:material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
 
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).

@@ -7,7 +7,7 @@
 | **SCPH-3000x to 5000x** | Fat: internal HDD with network adapter |
 | **SCPH-7000x to 9000x** | Slim |
 
-**Legend:** :material-wrench: **PixelNet installs it** · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
+**Legend:** :material-wrench: **PixelNet installs it** (shop product, or on request: write to us) · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
 
 ## Video
 
@@ -21,7 +21,7 @@ Internal HDMI kit that taps the console's digital video. Basic version (720p, gr
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
-:material-account-hard-hat: by [PixelFX](https://www.pixelfx.co){ target=_blank } · [:material-cart: Buy](https://www.pixelfx.co/retro-gem-kit?k=ps2-fat){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [PixelFX](https://www.pixelfx.co){ target=_blank } · [:material-cart: Buy](https://www.pixelfx.co/retro-gem-kit?k=ps2-fat){ target=_blank }
 
 ## Games & storage
 
@@ -34,6 +34,8 @@ Hard drive or SSD in the network adapter bay: fast loading with OPL.
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 ### MX4SIO
 
@@ -85,6 +87,8 @@ Hardware chip for imports and backups, when a softmod isn't enough.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d4">■■■■</span> **Expert** · Desoldering large chips or lifting chip pins, board rework. Good desoldering tools needed.
 </div>
 
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
+
 ## Maintenance & reliability
 
 ### Laser, fan and thermal paste
@@ -96,6 +100,8 @@ Laser service and fresh thermal paste keep the fat models running cool.
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).

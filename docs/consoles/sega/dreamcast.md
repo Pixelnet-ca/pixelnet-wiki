@@ -6,7 +6,7 @@
 |---|---|
 | **HKT-3000 / 3010 / 3020** | Region versions; mods are the same |
 
-**Legend:** :material-wrench: **PixelNet installs it** · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
+**Legend:** :material-wrench: **PixelNet installs it** (shop product, or on request: write to us) · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
 
 ## Video
 
@@ -20,7 +20,7 @@ Internal HDMI kit that taps the console's digital video. Basic version (720p, gr
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
-:material-account-hard-hat: by [PixelFX](https://www.pixelfx.co){ target=_blank } · [:material-cart: Buy](https://www.pixelfx.co/retro-gem-kit?k=dc){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [PixelFX](https://www.pixelfx.co){ target=_blank } · [:material-cart: Buy](https://www.pixelfx.co/retro-gem-kit?k=dc){ target=_blank }
 
 ### DCHDMI
 
@@ -32,7 +32,7 @@ Internal digital HDMI output, open source. Cleaner than a VGA-to-HDMI adapter.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
-[:material-cart: Buy](https://github.com/chriz2600/DreamcastHDMI){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · [:material-cart: Buy](https://github.com/chriz2600/DreamcastHDMI){ target=_blank }
 
 ## Games & storage
 
@@ -48,6 +48,18 @@ Replaces the GD-ROM drive: games load from an SD card, faster and silent.
 
 [:material-wrench: **PixelNet installs it**](https://pixelnet.ca/products/gdemu-dreamcast)
 
+### KatanaDrive (TicKnot)
+
+Redesigned GDEMU clone that runs GDEMU 5.20.5 firmware, from SD card. VA1 boards only: check the board revision before buying.
+
+<div class="pn-rate" markdown>
+<span class="pn-k">Community</span> <span class="pn-stars pn-r3">★★★☆☆</span> **Good, with caveats** · Fits GDEMU mount kits and loads games well. New and less proven: early testers report CDI homebrew that won't direct-boot from openMenu and no audio CD playback.
+
+<span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
+</div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · [:material-cart: Buy](https://www.aliexpress.com/item/1005013107221481.html){ target=_blank }
+
 ### MODE (Terraonion)
 
 ODE with SD and SSD/HDD support and a richer menu.
@@ -58,7 +70,7 @@ ODE with SD and SSD/HDD support and a richer menu.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
 </div>
 
-[:material-cart: Buy](https://www.terraonion.com){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · [:material-cart: Buy](https://www.terraonion.com){ target=_blank }
 
 ## Region & frequency
 
@@ -72,7 +84,7 @@ Replacement BIOS to play every region and boot faster.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
-:material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
 
 ## Upgrades & features
 
@@ -86,6 +98,8 @@ A quieter, cooler fan (often a Noctua) with a bracket. Great with an ODE.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
+
 ## Power & battery
 
 ### DreamPSU
@@ -98,6 +112,8 @@ Modern replacement power supply: cooler and more reliable than the stock PSU.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
 </div>
 
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
+
 ### Clock battery
 
 Replaces the dead rechargeable clock battery (no more date prompt at every boot).
@@ -107,6 +123,8 @@ Replaces the dead rechargeable clock battery (no more date prompt at every boot)
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).

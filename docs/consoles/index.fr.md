@@ -2,7 +2,7 @@
 
 Choisis une marque, puis une console, pour voir tous les mods offerts, classés par type.
 
-**Légende :** :material-wrench: **Installé par PixelNet** · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
+**Légende :** :material-wrench: **Installé par PixelNet** (produit en boutique, ou sur demande : écris-nous) · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
 
 ## [Nintendo](nintendo/index.md)
 
@@ -24,7 +24,7 @@ De la Master System à la Dreamcast, plus la Game Gear.
 - [Master System](sega/master-system.md) · *6 mods*
 - [Genesis / Mega Drive](sega/genesis.md) · *12 mods*
 - [Saturn](sega/saturn.md) · *9 mods*
-- [Dreamcast](sega/dreamcast.md) · *8 mods*
+- [Dreamcast](sega/dreamcast.md) · *9 mods*
 - [Game Gear](sega/game-gear.md) · *12 mods*
 
 ## [Sony](sony/index.md)

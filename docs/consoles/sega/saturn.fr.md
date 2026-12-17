@@ -7,7 +7,7 @@
 | **Modèle 1** | Boutons ovales |
 | **Modèle 2** | Boutons ronds |
 
-**Légende :** :material-wrench: **Installé par PixelNet** · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
+**Légende :** :material-wrench: **Installé par PixelNet** (produit en boutique, ou sur demande : écris-nous) · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
 
 ## Jeux et stockage
 
@@ -21,7 +21,7 @@ ODE qui se branche sur le connecteur du lecteur : jeux sur carte SD, le lecteur 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d1">■□□□</span> **Facile** · Tournevis (souvent une pointe spéciale), pièces prêtes à installer, sans soudure.
 </div>
 
-[:material-cart: Acheter](https://www.satiator.net){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · [:material-cart: Acheter](https://www.satiator.net){ target=_blank }
 
 ### Rhea / Phoebe
 
@@ -33,7 +33,7 @@ ODE qui remplace le lecteur et charge sur carte SD (Rhea pour le modèle 1, Phoe
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d1">■□□□</span> **Facile** · Tournevis (souvent une pointe spéciale), pièces prêtes à installer, sans soudure.
 </div>
 
-[:material-cart: Acheter](https://www.terraonion.com){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · [:material-cart: Acheter](https://www.terraonion.com){ target=_blank }
 
 ### Fenrir
 
@@ -44,6 +44,8 @@ ODE économique qui remplace la carte du lecteur.
 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d1">■□□□</span> **Facile** · Tournevis (souvent une pointe spéciale), pièces prêtes à installer, sans soudure.
 </div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
 
 ## Région et fréquence
 
@@ -57,7 +59,7 @@ BIOS de remplacement pour jouer aux jeux de toutes les régions.
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
-:material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · :material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
 
 ### Sélecteur de région et 50/60 Hz
 
@@ -68,6 +70,8 @@ Joue aux jeux japonais et européens sur une Saturn nord-américaine, en 50 ou 6
 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
 
 ## Alimentation et batterie
 
@@ -81,6 +85,8 @@ Remplace la pile CR2032 pour garder l'horloge et les sauvegardes. Facile, sans s
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d0">□□□□</span> **Brancher et jouer** · Aucun outil, rien à ouvrir.
 </div>
 
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
+
 ### FRAM
 
 Remplace la mémoire de sauvegarde interne par de la FRAM : les sauvegardes survivent sans pile.
@@ -91,7 +97,7 @@ Remplace la mémoire de sauvegarde interne par de la FRAM : les sauvegardes surv
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
-:material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · :material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
 
 ### CleanPower
 
@@ -103,7 +109,7 @@ Carte d'alimentation moderne de remplacement pour la Saturn.
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
-:material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · :material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
 
 ## Entretien et fiabilité
 
@@ -117,7 +123,7 @@ Remplace les vieux condensateurs électrolytiques. Règle ou prévient le bourdo
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
-[:material-cart: Kit de condensateurs PixelNet](https://pixelnet.ca/fr/products/cap-kit-sega-saturn)
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · [:material-cart: Kit de condensateurs PixelNet](https://pixelnet.ca/fr/products/cap-kit-sega-saturn)
 
 !!! tip "Tu veux faire installer un mod ?"
     PixelNet installe des mods et répare des consoles sur demande, même pour des mods absents de la boutique. Écris à [support@pixelnet.ca](mailto:support@pixelnet.ca) ou visite [pixelnet.ca](https://pixelnet.ca).

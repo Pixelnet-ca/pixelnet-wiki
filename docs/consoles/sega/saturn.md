@@ -7,7 +7,7 @@
 | **Model 1** | Oval buttons |
 | **Model 2** | Round buttons |
 
-**Legend:** :material-wrench: **PixelNet installs it** · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
+**Legend:** :material-wrench: **PixelNet installs it** (shop product, or on request: write to us) · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
 
 ## Games & storage
 
@@ -21,7 +21,7 @@ ODE that plugs into the drive connector: games from an SD card, the drive stays 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
 </div>
 
-[:material-cart: Buy](https://www.satiator.net){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · [:material-cart: Buy](https://www.satiator.net){ target=_blank }
 
 ### Rhea / Phoebe
 
@@ -33,7 +33,7 @@ ODE that replaces the disc drive and loads from SD (Rhea for Model 1, Phoebe for
 <span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
 </div>
 
-[:material-cart: Buy](https://www.terraonion.com){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · [:material-cart: Buy](https://www.terraonion.com){ target=_blank }
 
 ### Fenrir
 
@@ -44,6 +44,8 @@ Budget ODE that replaces the drive board.
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 ## Region & frequency
 
@@ -57,7 +59,7 @@ Replacement BIOS to play games from every region.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
-:material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
 
 ### Region and 50/60 Hz switch
 
@@ -68,6 +70,8 @@ Play Japanese and European games on a North American Saturn, at 50 or 60 Hz.
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 ## Power & battery
 
@@ -81,6 +85,8 @@ Replace the CR2032 to keep the clock and saves. Easy, no soldering.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d0">□□□□</span> **Plug and play** · No tools, nothing to open.
 </div>
 
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
+
 ### FRAM
 
 Replaces the internal save memory with FRAM so saves survive without the battery.
@@ -91,7 +97,7 @@ Replaces the internal save memory with FRAM so saves survive without the battery
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
-:material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
 
 ### CleanPower
 
@@ -103,7 +109,7 @@ Modern replacement power board for the Saturn.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
-:material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
 
 ## Maintenance & reliability
 
@@ -117,7 +123,7 @@ Replaces the old electrolytic capacitors. Fixes or prevents hum, weak sound, dim
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
-[:material-cart: PixelNet cap kit](https://pixelnet.ca/products/cap-kit-sega-saturn)
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · [:material-cart: PixelNet cap kit](https://pixelnet.ca/products/cap-kit-sega-saturn)
 
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).

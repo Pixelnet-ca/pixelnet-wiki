@@ -6,7 +6,7 @@
 |---|---|
 | **HKT-3000 / 3010 / 3020** | Versions par région; mêmes mods |
 
-**Légende :** :material-wrench: **Installé par PixelNet** · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
+**Légende :** :material-wrench: **Installé par PixelNet** (produit en boutique, ou sur demande : écris-nous) · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
 
 ## Vidéo
 
@@ -20,7 +20,7 @@ Trousse HDMI interne qui prend la vidéo numérique de la console. Version Basic
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
-:material-account-hard-hat: par [PixelFX](https://www.pixelfx.co){ target=_blank } · [:material-cart: Acheter](https://www.pixelfx.co/retro-gem-kit?k=dc){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · :material-account-hard-hat: par [PixelFX](https://www.pixelfx.co){ target=_blank } · [:material-cart: Acheter](https://www.pixelfx.co/retro-gem-kit?k=dc){ target=_blank }
 
 ### DCHDMI
 
@@ -32,7 +32,7 @@ Sortie HDMI numérique interne, open source. Plus propre qu'un adaptateur VGA-HD
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
-[:material-cart: Acheter](https://github.com/chriz2600/DreamcastHDMI){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · [:material-cart: Acheter](https://github.com/chriz2600/DreamcastHDMI){ target=_blank }
 
 ## Jeux et stockage
 
@@ -48,6 +48,18 @@ Remplace le lecteur GD-ROM : les jeux se chargent sur carte SD, plus vite et san
 
 [:material-wrench: **Installé par PixelNet**](https://pixelnet.ca/fr/products/gdemu-dreamcast)
 
+### KatanaDrive (TicKnot)
+
+Clone redessiné du GDEMU, avec le micrologiciel GDEMU 5.20.5, sur carte SD. Cartes VA1 seulement : vérifie la révision de la carte avant d'acheter.
+
+<div class="pn-rate" markdown>
+<span class="pn-k">Communauté</span> <span class="pn-stars pn-r3">★★★☆☆</span> **Bon, avec réserves** · Compatible avec les supports GDEMU et charge bien les jeux. Récent et moins éprouvé : les premiers tests rapportent des CDI maison qui ne démarrent pas directement dans openMenu et aucune lecture de CD audio.
+
+<span class="pn-k">Installation</span> <span class="pn-bar pn-d1">■□□□</span> **Facile** · Tournevis (souvent une pointe spéciale), pièces prêtes à installer, sans soudure.
+</div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · [:material-cart: Acheter](https://www.aliexpress.com/item/1005013107221481.html){ target=_blank }
+
 ### MODE (Terraonion)
 
 ODE qui prend en charge la carte SD et le SSD/disque dur, avec un menu plus complet.
@@ -58,7 +70,7 @@ ODE qui prend en charge la carte SD et le SSD/disque dur, avec un menu plus comp
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d1">■□□□</span> **Facile** · Tournevis (souvent une pointe spéciale), pièces prêtes à installer, sans soudure.
 </div>
 
-[:material-cart: Acheter](https://www.terraonion.com){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · [:material-cart: Acheter](https://www.terraonion.com){ target=_blank }
 
 ## Région et fréquence
 
@@ -72,7 +84,7 @@ BIOS de remplacement pour jouer toutes les régions et démarrer plus vite.
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
-:material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · :material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
 
 ## Améliorations et fonctions
 
@@ -86,6 +98,8 @@ Un ventilateur plus silencieux et efficace (souvent un Noctua) avec support. Par
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
+
 ## Alimentation et batterie
 
 ### DreamPSU
@@ -98,6 +112,8 @@ Bloc d'alimentation moderne de remplacement : plus froid et plus fiable que l'or
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d1">■□□□</span> **Facile** · Tournevis (souvent une pointe spéciale), pièces prêtes à installer, sans soudure.
 </div>
 
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
+
 ### Pile d'horloge
 
 Remplace la pile rechargeable d'horloge morte (fini la date à chaque démarrage).
@@ -107,6 +123,8 @@ Remplace la pile rechargeable d'horloge morte (fini la date à chaque démarrage
 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
 
 !!! tip "Tu veux faire installer un mod ?"
     PixelNet installe des mods et répare des consoles sur demande, même pour des mods absents de la boutique. Écris à [support@pixelnet.ca](mailto:support@pixelnet.ca) ou visite [pixelnet.ca](https://pixelnet.ca).

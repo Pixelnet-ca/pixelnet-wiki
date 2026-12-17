@@ -7,7 +7,7 @@
 | **SCPH-1001 à 9001** | PlayStation grise |
 | **SCPH-101** | PSone |
 
-**Légende :** :material-wrench: **Installé par PixelNet** · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
+**Légende :** :material-wrench: **Installé par PixelNet** (produit en boutique, ou sur demande : écris-nous) · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
 
 ## Vidéo
 
@@ -21,7 +21,7 @@ Trousse HDMI interne qui prend la vidéo numérique de la console. Version Basic
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
-:material-account-hard-hat: par [PixelFX](https://www.pixelfx.co){ target=_blank } · [:material-cart: Acheter](https://www.pixelfx.co/retro-gem-kit?k=ps1){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · :material-account-hard-hat: par [PixelFX](https://www.pixelfx.co){ target=_blank } · [:material-cart: Acheter](https://www.pixelfx.co/retro-gem-kit?k=ps1){ target=_blank }
 
 ### PS1Digital (PixelFX)
 
@@ -33,7 +33,7 @@ Ancienne carte HDMI de PixelFX avec mise à l'échelle et désentrelacement. Plu
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
-:material-account-hard-hat: par [PixelFX](https://www.pixelfx.co){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · :material-account-hard-hat: par [PixelFX](https://www.pixelfx.co){ target=_blank }
 
 ## Jeux et stockage
 
@@ -59,6 +59,8 @@ ODE open source, alternative moins chère au XStation.
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
+
 ### PSIO
 
 Se branche dans le port parallèle à l'arrière (premiers modèles seulement). Le lecteur reste en place.
@@ -68,6 +70,8 @@ Se branche dans le port parallèle à l'arrière (premiers modèles seulement). 
 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
 
 ## Région et fréquence
 
@@ -81,7 +85,7 @@ Modchip open source pour jouer les jeux importés et les copies de sauvegarde.
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
-[:material-cart: Acheter](https://github.com/kalymos/PsNee){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · [:material-cart: Acheter](https://github.com/kalymos/PsNee){ target=_blank }
 
 ## Entretien et fiabilité
 
@@ -95,6 +99,8 @@ Nettoyer, ajuster ou remplacer le laser quand les disques sautent ou ne lisent p
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
+
 ### Recap
 
 Remplace les vieux condensateurs électrolytiques. Règle ou prévient le bourdonnement, le son faible, l'image terne et les problèmes d'alimentation.
@@ -105,7 +111,7 @@ Remplace les vieux condensateurs électrolytiques. Règle ou prévient le bourdo
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
 
-[:material-cart: Kit de condensateurs PixelNet](https://pixelnet.ca/fr/products/cap-kit-playstation)
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · [:material-cart: Kit de condensateurs PixelNet](https://pixelnet.ca/fr/products/cap-kit-playstation)
 
 !!! tip "Tu veux faire installer un mod ?"
     PixelNet installe des mods et répare des consoles sur demande, même pour des mods absents de la boutique. Écris à [support@pixelnet.ca](mailto:support@pixelnet.ca) ou visite [pixelnet.ca](https://pixelnet.ca).

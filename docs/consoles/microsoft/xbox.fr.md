@@ -6,7 +6,7 @@
 |---|---|
 | **1.0 à 1.6** | Révisions de carte mère; les mods en dépendent |
 
-**Légende :** :material-wrench: **Installé par PixelNet** · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
+**Légende :** :material-wrench: **Installé par PixelNet** (produit en boutique, ou sur demande : écris-nous) · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
 
 ## Vidéo
 
@@ -20,6 +20,8 @@ Carte interne qui ajoute une sortie HDMI numérique.
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
+
 ## Jeux et stockage
 
 ### Disque dur plus gros / SSD
@@ -31,6 +33,8 @@ Disque IDE plus gros ou SSD SATA avec adaptateur, pour les jeux et les émulateu
 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d1">■□□□</span> **Facile** · Tournevis (souvent une pointe spéciale), pièces prêtes à installer, sans soudure.
 </div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
 
 ## Softmod et homebrew
 
@@ -56,6 +60,8 @@ Mod matériel pour un BIOS personnalisé (ex. OpenXenium, open source). Le flash
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
+
 ## Améliorations et fonctions
 
 ### Mise à niveau RAM / processeur
@@ -68,6 +74,8 @@ Mods avancés : 128 Mo de RAM et un processeur plus rapide, utiles pour le homeb
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d4">■■■■</span> **Expert** · Dessouder de grosses puces ou soulever des pattes, retouches de carte. Bons outils de dessoudage requis.
 </div>
 
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
+
 ## Entretien et fiabilité
 
 ### Retrait du condensateur d'horloge (essentiel)
@@ -79,6 +87,8 @@ Le condensateur d'horloge coule et ronge la carte. Enlève-le sur toutes les Xbo
 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
 
 !!! tip "Tu veux faire installer un mod ?"
     PixelNet installe des mods et répare des consoles sur demande, même pour des mods absents de la boutique. Écris à [support@pixelnet.ca](mailto:support@pixelnet.ca) ou visite [pixelnet.ca](https://pixelnet.ca).

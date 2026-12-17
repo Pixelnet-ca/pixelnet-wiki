@@ -8,7 +8,7 @@
 | **SNS-101** | SNES Jr / Mini : pas de RGB d'origine |
 | **SHVC-001** | Super Famicom (Japon) |
 
-**Légende :** :material-wrench: **Installé par PixelNet** · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
+**Légende :** :material-wrench: **Installé par PixelNet** (produit en boutique, ou sur demande : écris-nous) · :material-book-open-variant: **Guide** sur ce wiki · :material-power-plug: **Sans installation** (cartouche, adaptateur ou logiciel) · :material-cart: **Acheter** à la source officielle
 
 ## Vidéo
 
@@ -34,7 +34,7 @@ SNES 2 puces : récupère la netteté perdue dans le circuit vidéo, près de la
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
-:material-account-hard-hat: par [Voultar](https://voultar.com/index.php?route=product/category&path=59){ target=_blank } · [:material-cart: Acheter](https://voultar.com/index.php?route=product/category&path=59){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · :material-account-hard-hat: par [Voultar](https://voultar.com/index.php?route=product/category&path=59){ target=_blank } · [:material-cart: Acheter](https://voultar.com/index.php?route=product/category&path=59){ target=_blank }
 
 ### SNESRGB (bypass)
 
@@ -46,7 +46,7 @@ Amplificateur RGB bypass : RGB plus propre sur les consoles 1CHIP, et ramène le
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
-:material-account-hard-hat: par [Voultar](https://voultar.com/index.php?route=product/category&path=59){ target=_blank } · [:material-cart: Acheter](https://voultar.com/index.php?route=product/category&path=59){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · :material-account-hard-hat: par [Voultar](https://voultar.com/index.php?route=product/category&path=59){ target=_blank } · [:material-cart: Acheter](https://voultar.com/index.php?route=product/category&path=59){ target=_blank }
 
 ## Jeux et stockage
 
@@ -72,7 +72,7 @@ Mémoire reprogrammable qui remplace la ROM d'une cartouche, par exemple pour me
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
-:material-account-hard-hat: par [Voultar](https://voultar.com/index.php?route=product/category&path=59){ target=_blank } · [:material-cart: Acheter](https://voultar.com/index.php?route=product/category&path=59){ target=_blank }
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · :material-account-hard-hat: par [Voultar](https://voultar.com/index.php?route=product/category&path=59){ target=_blank } · [:material-cart: Acheter](https://voultar.com/index.php?route=product/category&path=59){ target=_blank }
 
 ## Région et fréquence
 
@@ -86,6 +86,8 @@ Remplace la puce de verrouillage : joue toutes les régions et change 50/60 Hz a
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
+
 ### Fente de cartouche taillée
 
 On enlève les languettes de plastique pour que les cartouches Super Famicom entrent dans une SNES nord-américaine.
@@ -95,6 +97,8 @@ On enlève les languettes de plastique pour que les cartouches Super Famicom ent
 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d1">■□□□</span> **Facile** · Tournevis (souvent une pointe spéciale), pièces prêtes à installer, sans soudure.
 </div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
 
 ## Améliorations et fonctions
 
@@ -108,6 +112,8 @@ Augmente la vitesse du processeur pour réduire les ralentissements dans certain
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d3">■■■□</span> **Avancé** · Soudure fine sur de petits points, retrait de composants, coupe de pistes.
 </div>
 
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
+
 ## Alimentation et batterie
 
 ### Régulateur à découpage
@@ -119,6 +125,8 @@ Remplace le régulateur linéaire 7805, qui chauffe, par un modèle moderne : mo
 
 <span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
 </div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
 
 !!! tip "Tu veux faire installer un mod ?"
     PixelNet installe des mods et répare des consoles sur demande, même pour des mods absents de la boutique. Écris à [support@pixelnet.ca](mailto:support@pixelnet.ca) ou visite [pixelnet.ca](https://pixelnet.ca).

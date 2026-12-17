@@ -7,7 +7,7 @@
 | **SCPH-1001 to 9001** | Grey PlayStation |
 | **SCPH-101** | PSone |
 
-**Legend:** :material-wrench: **PixelNet installs it** · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
+**Legend:** :material-wrench: **PixelNet installs it** (shop product, or on request: write to us) · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
 
 ## Video
 
@@ -21,7 +21,7 @@ Internal HDMI kit that taps the console's digital video. Basic version (720p, gr
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
-:material-account-hard-hat: by [PixelFX](https://www.pixelfx.co){ target=_blank } · [:material-cart: Buy](https://www.pixelfx.co/retro-gem-kit?k=ps1){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [PixelFX](https://www.pixelfx.co){ target=_blank } · [:material-cart: Buy](https://www.pixelfx.co/retro-gem-kit?k=ps1){ target=_blank }
 
 ### PS1Digital (PixelFX)
 
@@ -33,7 +33,7 @@ Older PixelFX HDMI board with scaling and de-interlacing. No longer on PixelFX's
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
-:material-account-hard-hat: by [PixelFX](https://www.pixelfx.co){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [PixelFX](https://www.pixelfx.co){ target=_blank }
 
 ## Games & storage
 
@@ -59,6 +59,8 @@ Open-source ODE, cheaper alternative to the XStation.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d3">■■■□</span> **Advanced** · Fine soldering on small points, removing parts, cutting traces.
 </div>
 
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
+
 ### PSIO
 
 Plugs into the parallel port at the back (early models only). The drive stays in place.
@@ -68,6 +70,8 @@ Plugs into the parallel port at the back (early models only). The drive stays in
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 ## Region & frequency
 
@@ -81,7 +85,7 @@ Open-source modchip to play imports and backup discs.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
-[:material-cart: Buy](https://github.com/kalymos/PsNee){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · [:material-cart: Buy](https://github.com/kalymos/PsNee){ target=_blank }
 
 ## Maintenance & reliability
 
@@ -95,6 +99,8 @@ Cleaning, adjusting or replacing the laser when discs skip or won't read.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
+
 ### Recap
 
 Replaces the old electrolytic capacitors. Fixes or prevents hum, weak sound, dim picture and power problems.
@@ -105,7 +111,7 @@ Replaces the old electrolytic capacitors. Fixes or prevents hum, weak sound, dim
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
-[:material-cart: PixelNet cap kit](https://pixelnet.ca/products/cap-kit-playstation)
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · [:material-cart: PixelNet cap kit](https://pixelnet.ca/products/cap-kit-playstation)
 
 !!! tip "Want a mod installed?"
     PixelNet installs mods and repairs consoles on request, even for mods not listed in the shop. Write to [support@pixelnet.ca](mailto:support@pixelnet.ca) or visit [pixelnet.ca](https://pixelnet.ca).

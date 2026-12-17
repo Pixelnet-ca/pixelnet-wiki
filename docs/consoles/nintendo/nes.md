@@ -8,7 +8,7 @@
 | **NES-101** | Top-loader, RF only |
 | **HVC-001 / HVC-101** | Famicom / AV Famicom (Japan) |
 
-**Legend:** :material-wrench: **PixelNet installs it** · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
+**Legend:** :material-wrench: **PixelNet installs it** (shop product, or on request: write to us) · :material-book-open-variant: **Guide** on this wiki · :material-power-plug: **No install** (cart, adapter or software) · :material-cart: **Buy** from the official source
 
 ## Video
 
@@ -46,6 +46,8 @@ Digital HDMI output (up to 1080p) with palettes, scanlines and an on-screen menu
 <span class="pn-k">Install</span> <span class="pn-bar pn-d4">■■■■</span> **Expert** · Desoldering large chips or lifting chip pins, board rework. Good desoldering tools needed.
 </div>
 
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
+
 ### AV mod (top-loader, Famicom)
 
 Adds the composite (and sometimes S-Video) output that the NES-101 and the original Famicom are missing.
@@ -55,6 +57,8 @@ Adds the composite (and sometimes S-Video) output that the NES-101 and the origi
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 ## Audio
 
@@ -68,7 +72,7 @@ Wires the expansion port so Famicom expansion sound chips (VRC6, etc.) play thro
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
-[:material-book-open-variant: Guide](../../guides/nes-expansion-audio.md)
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · [:material-book-open-variant: Guide](../../guides/nes-expansion-audio.md)
 
 ## Games & storage
 
@@ -96,7 +100,7 @@ RetroSix kit to play cartridges from any region on your NES.
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
-:material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
 
 ### 10NES disable (CIC)
 
@@ -108,7 +112,7 @@ Cuts one pin on the lockout chip. Ends the boot-blinking caused by the chip and 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
 </div>
 
-[:material-book-open-variant: Guide](../../guides/nes-region-free.md)
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · [:material-book-open-variant: Guide](../../guides/nes-region-free.md)
 
 ## Maintenance & reliability
 
@@ -121,6 +125,8 @@ Refurbishing or replacing the cartridge connector: the main cure for the blinkin
 
 <span class="pn-k">Install</span> <span class="pn-bar pn-d1">■□□□</span> **Easy** · Screwdriver (often a game bit), drop-in parts, no soldering.
 </div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
 
 ### Nin10-Drawer
 
