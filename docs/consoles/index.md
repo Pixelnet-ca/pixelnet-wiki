@@ -14,7 +14,7 @@ Home consoles and handhelds, from the NES to the Wii.
 - [GameCube](nintendo/gamecube.md) · *6 mods*
 - [Wii](nintendo/wii.md) · *5 mods*
 - [Game Boy / Game Boy Pocket](nintendo/game-boy.md) · *10 mods*
-- [Game Boy Color](nintendo/game-boy-color.md) · *8 mods*
+- [Game Boy Color](nintendo/game-boy-color.md) · *10 mods*
 - [Game Boy Advance / SP](nintendo/game-boy-advance.md) · *8 mods*
 
 ## [Sega](sega/index.md)

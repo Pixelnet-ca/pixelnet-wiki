@@ -98,6 +98,32 @@ Pile rechargeable par USB-C, prête à installer, sans soudure. Un voyant vert i
 
 [:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · :material-account-hard-hat: par [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Acheter](https://www.retrosix.co.uk){ target=_blank }
 
+## Entretien et fiabilité
+
+### Recap
+
+Remplace les vieux condensateurs électrolytiques. Règle ou prévient le bourdonnement, le son faible, l'image terne et les problèmes d'alimentation.
+
+<div class="pn-rate" markdown>
+<span class="pn-k">Communauté</span> <span class="pn-stars pn-r4">★★★★☆</span> **Recommandé** · Bon entretien sur les consoles vieillissantes, et essentiel avant les mods gourmands en énergie.
+
+<span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
+</div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact) · [:material-cart: Kit de condensateurs PixelNet](https://pixelnet.ca/fr/products/cap-kit-game-boy-color)
+
+### Correctif de bruit C32 (680 µF)
+
+Remplace le condensateur C32 (100 µF d'origine) par un 680 µF 6,3 V. Réduit le souffle et le bourdonnement qu'un écran IPS ou un ampli ajoute au haut-parleur.
+
+<div class="pn-rate" markdown>
+<span class="pn-k">Communauté</span> <span class="pn-stars pn-r4">★★★★☆</span> **Recommandé** · Peu coûteux, souvent recommandé après un IPS; les propriétaires rapportent la plupart du bourdonnement disparu.
+
+<span class="pn-k">Installation</span> <span class="pn-bar pn-d2">■■□□</span> **Intermédiaire** · Soudure de base : quelques fils ou composants traversants.
+</div>
+
+[:material-wrench: **Installé par PixelNet (sur demande)**](https://pixelnet.ca/fr/pages/contact)
+
 ## Boîtier et boutons
 
 ### Boîtier, boutons et lentille en verre

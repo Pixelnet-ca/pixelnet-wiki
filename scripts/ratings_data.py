@@ -163,6 +163,8 @@ R = {
 ("game-boy-color", "Pro Sound"): (3, 2, "For chiptune and line-out use.", "Pour la chiptune et la sortie ligne."),
 ("game-boy-color", "CleanJuice USB-C"): (4, 1, "Drop-in, no soldering. Pairs well with an IPS screen.", "Prête à installer, sans soudure. Va bien avec un écran IPS."),
 ("game-boy-color", "Shell, buttons and glass lens"): (4, 1, "Easy and IPS-ready.", "Facile et prêt pour l'IPS."),
+("game-boy-color", "Recap"): (4, 2, "Good care on aging units, and a must before power-hungry mods.", "Bon entretien sur les consoles vieillissantes, et essentiel avant les mods gourmands en énergie."),
+("game-boy-color", "C32 noise fix (680µF)"): (4, 2, "Cheap, widely recommended after an IPS install; owners report most of the hum gone.", "Peu coûteux, souvent recommandé après un IPS; les propriétaires rapportent la plupart du bourdonnement disparu."),
 # ── GBA ──
 ("game-boy-advance", "CleanScreen IPS"): (4, 1,
  "Drop-in with no shell cutting, very low power draw, true-to-original colour mode.",

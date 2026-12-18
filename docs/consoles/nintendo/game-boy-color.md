@@ -98,6 +98,32 @@ Drop-in rechargeable battery charged by USB-C, no soldering. A green LED shows U
 
 [:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · :material-account-hard-hat: by [RetroSix](https://www.retrosix.co.uk){ target=_blank } · [:material-cart: Buy](https://www.retrosix.co.uk){ target=_blank }
 
+## Maintenance & reliability
+
+### Recap
+
+Replaces the old electrolytic capacitors. Fixes or prevents hum, weak sound, dim picture and power problems.
+
+<div class="pn-rate" markdown>
+<span class="pn-k">Community</span> <span class="pn-stars pn-r4">★★★★☆</span> **Recommended** · Good care on aging units, and a must before power-hungry mods.
+
+<span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
+</div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact) · [:material-cart: PixelNet cap kit](https://pixelnet.ca/products/cap-kit-game-boy-color)
+
+### C32 noise fix (680µF)
+
+Swaps the C32 capacitor (100µF stock) for a 680µF 6.3V one. Cuts the hiss and hum an IPS screen or audio amp adds to the speaker.
+
+<div class="pn-rate" markdown>
+<span class="pn-k">Community</span> <span class="pn-stars pn-r4">★★★★☆</span> **Recommended** · Cheap, widely recommended after an IPS install; owners report most of the hum gone.
+
+<span class="pn-k">Install</span> <span class="pn-bar pn-d2">■■□□</span> **Intermediate** · Basic soldering: a few wires or through-hole parts.
+</div>
+
+[:material-wrench: **PixelNet installs it (on request)**](https://pixelnet.ca/pages/contact)
+
 ## Shell & buttons
 
 ### Shell, buttons and glass lens
