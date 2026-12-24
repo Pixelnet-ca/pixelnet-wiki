@@ -28,7 +28,7 @@ Branché, prêt à jouer. Entrées composite, S-Vidéo et composante, sortie HDM
 
 Latence quasi nulle et image ultra nette à partir d'une source RGB, composante ou VGA. Le partenaire idéal d'une console moddée RGB.
 
-[Acheter sur AliExpress :material-open-in-new:](https://www.aliexpress.com/item/1005012782756904.html){ .md-button .md-button--primary target=_blank }
+[Acheter chez PixelNet :material-cart:](https://pixelnet.ca/fr/products/ossc){ .md-button .md-button--primary }
 
 ## Lequel choisir ?
 

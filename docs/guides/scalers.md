@@ -28,7 +28,7 @@ Plug and play. Composite, S-Video and component in, HDMI out with line doubling.
 
 Ultra-low latency and razor-sharp picture from RGB, component or VGA. The ideal partner for an RGB-modded console.
 
-[Buy on AliExpress :material-open-in-new:](https://www.aliexpress.com/item/1005012782756904.html){ .md-button .md-button--primary target=_blank }
+[Buy at PixelNet :material-cart:](https://pixelnet.ca/products/ossc){ .md-button .md-button--primary }
 
 ## Which one?
 
