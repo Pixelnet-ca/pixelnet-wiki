@@ -69,7 +69,7 @@ La Xbox originale.
 3DO, ColecoVision, Intellivision et Vectrex.
 
 - [3DO](other/3do.md) · *4 mods*
-- [ColecoVision](other/colecovision.md) · *3 mods*
+- [ColecoVision](other/colecovision.md) · *12 mods*
 - [Intellivision](other/intellivision.md) · *2 mods*
 - [Vectrex](other/vectrex.md) · *2 mods*
 
